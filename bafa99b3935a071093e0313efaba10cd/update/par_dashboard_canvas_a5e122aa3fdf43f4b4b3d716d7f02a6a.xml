@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="par_dashboard_canvas">
+  <par_dashboard_canvas action="INSERT_OR_UPDATE">
+    <sys_id>a5e122aa3fdf43f4b4b3d716d7f02a6a</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>par_dashboard_canvas_a5e122aa3fdf43f4b4b3d716d7f02a6a</sys_update_name>
+    <dashboard>da678a2615b146a6931aa282637bcea2</dashboard>
+    <dashboard_tab>fbe0fcdc88eb488bbd1d36b12a82de94</dashboard_tab>
+  </par_dashboard_canvas>
+</record_update>

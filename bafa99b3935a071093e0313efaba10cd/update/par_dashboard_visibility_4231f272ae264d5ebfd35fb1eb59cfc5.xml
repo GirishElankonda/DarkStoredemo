@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="par_dashboard_visibility">
+  <par_dashboard_visibility action="INSERT_OR_UPDATE">
+    <sys_id>4231f272ae264d5ebfd35fb1eb59cfc5</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>par_dashboard_visibility_4231f272ae264d5ebfd35fb1eb59cfc5</sys_update_name>
+    <dashboard>da678a2615b146a6931aa282637bcea2</dashboard>
+    <experience>bdf75b731bbc4644b8ab65e7db9c643d</experience>
+  </par_dashboard_visibility>
+</record_update>
