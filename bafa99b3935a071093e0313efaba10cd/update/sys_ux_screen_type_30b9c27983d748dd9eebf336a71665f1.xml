@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_screen_type">
+  <sys_ux_screen_type action="INSERT_OR_UPDATE">
+    <sys_id>30b9c27983d748dd9eebf336a71665f1</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>sys_ux_screen_type_30b9c27983d748dd9eebf336a71665f1</sys_update_name>
+    <description/>
+    <name>Simple List</name>
+  </sys_ux_screen_type>
+</record_update>

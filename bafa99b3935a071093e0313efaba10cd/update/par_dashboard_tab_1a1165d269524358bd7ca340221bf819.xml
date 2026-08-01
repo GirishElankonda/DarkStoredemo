@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="par_dashboard_tab">
+  <par_dashboard_tab action="INSERT_OR_UPDATE">
+    <sys_id>1a1165d269524358bd7ca340221bf819</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>par_dashboard_tab_1a1165d269524358bd7ca340221bf819</sys_update_name>
+    <active>true</active>
+    <dashboard>844ac02c75c54199b482fabd2fd6defe</dashboard>
+    <name>Operations Overview</name>
+    <order>0</order>
+  </par_dashboard_tab>
+</record_update>

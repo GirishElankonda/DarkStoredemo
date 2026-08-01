@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability">
+  <sys_ux_applicability action="INSERT_OR_UPDATE">
+    <sys_id>d128874e5f8347b39d70dade9cd535de</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>sys_ux_applicability_d128874e5f8347b39d70dade9cd535de</sys_update_name>
+    <active>true</active>
+    <description/>
+    <name>Dark Ops Command Center Users</name>
+    <role_names/>
+    <roles>9533925ef18a48e39324946846c49ef8,818a1a232c0f4f14abe8124539a58c98</roles>
+  </sys_ux_applicability>
+</record_update>

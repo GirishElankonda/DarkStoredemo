@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_page_property">
+  <sys_ux_page_property action="INSERT_OR_UPDATE">
+    <sys_id>a09d0acbc35b4e589782878b6445a3ed</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>sys_ux_page_property_a09d0acbc35b4e589782878b6445a3ed</sys_update_name>
+    <description/>
+    <name>wbApplicabilityConfigId</name>
+    <page>bdf75b731bbc4644b8ab65e7db9c643d</page>
+    <route/>
+    <suffix>wbApplicabilityConfigId</suffix>
+    <type>string</type>
+    <value>631c9be9bfc7465fb74badbcbb8729a7</value>
+  </sys_ux_page_property>
+</record_update>

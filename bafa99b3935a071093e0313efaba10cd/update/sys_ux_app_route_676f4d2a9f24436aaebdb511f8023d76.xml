@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+  <sys_ux_app_route action="INSERT_OR_UPDATE">
+    <sys_id>676f4d2a9f24436aaebdb511f8023d76</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>sys_ux_app_route_676f4d2a9f24436aaebdb511f8023d76</sys_update_name>
+    <app_config>631c9be9bfc7465fb74badbcbb8729a7</app_config>
+    <description/>
+    <extension_point/>
+    <fields>table</fields>
+    <icon/>
+    <interoperable>false</interoperable>
+    <name>Simple List</name>
+    <optional_parameters>listTitle,query,disableInlineEditing</optional_parameters>
+    <order>0</order>
+    <parent_macroponent>c276387cc331101080d6d3658940ddd2</parent_macroponent>
+    <parent_macroponent_composition_element_id/>
+    <route_type>simplelist</route_type>
+    <screen_type>30b9c27983d748dd9eebf336a71665f1</screen_type>
+  </sys_ux_app_route>
+</record_update>

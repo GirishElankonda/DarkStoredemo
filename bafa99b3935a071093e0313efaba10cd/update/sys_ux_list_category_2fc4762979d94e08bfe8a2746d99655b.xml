@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_list_category">
+  <sys_ux_list_category action="INSERT_OR_UPDATE">
+    <sys_id>2fc4762979d94e08bfe8a2746d99655b</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>sys_ux_list_category_2fc4762979d94e08bfe8a2746d99655b</sys_update_name>
+    <active>true</active>
+    <configuration>c41839cde4554518a9e7956dd969c73c</configuration>
+    <description/>
+    <order>10</order>
+    <title>Order Complaints</title>
+  </sys_ux_list_category>
+</record_update>

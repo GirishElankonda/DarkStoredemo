@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_page_property">
+  <sys_ux_page_property action="INSERT_OR_UPDATE">
+    <sys_id>84b75cdbe55b444da520b393d524fa9b</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>sys_ux_page_property_84b75cdbe55b444da520b393d524fa9b</sys_update_name>
+    <description/>
+    <name>chrome_header</name>
+    <page>bdf75b731bbc4644b8ab65e7db9c643d</page>
+    <route/>
+    <suffix>chrome_header</suffix>
+    <type>json</type>
+    <value>{"privatePage":{"userPrefsEnabled":false,"searchEnabled":false,"currentScreenLinkConfiguration":{},"globalTools":{"collapsingMenuId":0,"primaryItems":[],"secondaryItems":[]}},"publicPage":{"menuEnabled":false,"searchEnabled":false,"logoRoute":{},"actionButtons":[]}}</value>
+  </sys_ux_page_property>
+</record_update>
