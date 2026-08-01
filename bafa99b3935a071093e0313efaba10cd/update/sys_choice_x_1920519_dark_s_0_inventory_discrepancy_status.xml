@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="status" table="x_1920519_dark_s_0_inventory_discrepancy">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>b7463f869e1d4ae5936e6e0e1dc602b8</sys_id>
+      <name>x_1920519_dark_s_0_inventory_discrepancy</name>
+      <element>status</element>
+      <label>Open</label>
+      <value>open</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>56b0741502924609a5d295c8f662c3de</sys_id>
+      <name>x_1920519_dark_s_0_inventory_discrepancy</name>
+      <element>status</element>
+      <label>Investigating</label>
+      <value>investigating</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>5bfc92e8988f4fa0971947faeabf8596</sys_id>
+      <name>x_1920519_dark_s_0_inventory_discrepancy</name>
+      <element>status</element>
+      <label>Resolved</label>
+      <value>resolved</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>6ec392b58cd944c483f0b2c159a7a88a</sys_id>
+      <name>x_1920519_dark_s_0_inventory_discrepancy</name>
+      <element>status</element>
+      <label>Closed</label>
+      <value>closed</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>b7b1e0f082e94bc38c549be74aad24eb</sys_id>
+      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+      <name>x_1920519_dark_s_0_inventory_discrepancy</name>
+      <element>status</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

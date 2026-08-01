@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_ui_section caption="Picker Performance Details" section_id="e2fb02e773334c6eaff3866d8918ef73" sys_domain="global" table="x_1920519_dark_s_0_picker_performance" view="">
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.begin_split</element>
+      <position>0</position>
+      <sys_id>95e8b476d08041de883f7f5a4d1a23a7</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="Picker Performance Details" display_value="Picker Performance Details" name="x_1920519_dark_s_0_picker_performance" sys_domain="global" view="Default view">e2fb02e773334c6eaff3866d8918ef73</sys_ui_section>
+      <sys_user/>
+      <type>.begin_split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>dark_store_location</element>
+      <position>1</position>
+      <sys_id>189f09d1e05244d2862a0ed8ac4c16c9</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="Picker Performance Details" display_value="Picker Performance Details" name="x_1920519_dark_s_0_picker_performance" sys_domain="global" view="Default view">e2fb02e773334c6eaff3866d8918ef73</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>picker</element>
+      <position>2</position>
+      <sys_id>b265adcd14c94a7a923bb76e554ee1f2</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="Picker Performance Details" display_value="Picker Performance Details" name="x_1920519_dark_s_0_picker_performance" sys_domain="global" view="Default view">e2fb02e773334c6eaff3866d8918ef73</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>shift_date</element>
+      <position>3</position>
+      <sys_id>894fcbea16d0465bb4316dcaebe04745</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="Picker Performance Details" display_value="Picker Performance Details" name="x_1920519_dark_s_0_picker_performance" sys_domain="global" view="Default view">e2fb02e773334c6eaff3866d8918ef73</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>orders_picked</element>
+      <position>4</position>
+      <sys_id>688af983b1fb40fa82a3bae3daa502eb</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="Picker Performance Details" display_value="Picker Performance Details" name="x_1920519_dark_s_0_picker_performance" sys_domain="global" view="Default view">e2fb02e773334c6eaff3866d8918ef73</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>items_picked</element>
+      <position>5</position>
+      <sys_id>1433025f315d4749a81519a381c66b30</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="Picker Performance Details" display_value="Picker Performance Details" name="x_1920519_dark_s_0_picker_performance" sys_domain="global" view="Default view">e2fb02e773334c6eaff3866d8918ef73</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.split</element>
+      <position>6</position>
+      <sys_id>31e3c8614fc149fd93b9c595ed1a519b</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="Picker Performance Details" display_value="Picker Performance Details" name="x_1920519_dark_s_0_picker_performance" sys_domain="global" view="Default view">e2fb02e773334c6eaff3866d8918ef73</sys_ui_section>
+      <sys_user/>
+      <type>.split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>accuracy_rate</element>
+      <position>7</position>
+      <sys_id>cfe03c3c54c541fab518f888eab2aea0</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="Picker Performance Details" display_value="Picker Performance Details" name="x_1920519_dark_s_0_picker_performance" sys_domain="global" view="Default view">e2fb02e773334c6eaff3866d8918ef73</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>average_pick_time</element>
+      <position>8</position>
+      <sys_id>3b54917cbf704dd28e9d9ef120d71ec0</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="Picker Performance Details" display_value="Picker Performance Details" name="x_1920519_dark_s_0_picker_performance" sys_domain="global" view="Default view">e2fb02e773334c6eaff3866d8918ef73</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>errors_count</element>
+      <position>9</position>
+      <sys_id>8b4ed92953a04fab8450c913335f8082</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="Picker Performance Details" display_value="Picker Performance Details" name="x_1920519_dark_s_0_picker_performance" sys_domain="global" view="Default view">e2fb02e773334c6eaff3866d8918ef73</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>performance_rating</element>
+      <position>10</position>
+      <sys_id>f6bdc39efe204d71b337126f23a268f1</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="Picker Performance Details" display_value="Picker Performance Details" name="x_1920519_dark_s_0_picker_performance" sys_domain="global" view="Default view">e2fb02e773334c6eaff3866d8918ef73</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.end_split</element>
+      <position>11</position>
+      <sys_id>c89e091aa1c04989bf0ac117ca4e1422</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="Picker Performance Details" display_value="Picker Performance Details" name="x_1920519_dark_s_0_picker_performance" sys_domain="global" view="Default view">e2fb02e773334c6eaff3866d8918ef73</sys_ui_section>
+      <sys_user/>
+      <type>.end_split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>notes</element>
+      <position>12</position>
+      <sys_id>d695cb6516324bc3ad3fd3adf008162a</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="Picker Performance Details" display_value="Picker Performance Details" name="x_1920519_dark_s_0_picker_performance" sys_domain="global" view="Default view">e2fb02e773334c6eaff3866d8918ef73</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_section action="INSERT_OR_UPDATE">
+      <caption>Picker Performance Details</caption>
+      <header>false</header>
+      <name>x_1920519_dark_s_0_picker_performance</name>
+      <roles/>
+      <sys_domain>global</sys_domain>
+      <sys_id>e2fb02e773334c6eaff3866d8918ef73</sys_id>
+      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+      <sys_user/>
+      <title>false</title>
+      <view_name/>
+      <view display_value="Default view" name="NULL">Default view</view>
+    </sys_ui_section>
+  </sys_ui_section>
+</record_update>

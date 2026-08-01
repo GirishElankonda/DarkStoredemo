@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="issue_category" table="x_1920519_dark_s_0_store_operational_issue">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>5ed0baa2f3eb4bce941e85ef5a6b2898</sys_id>
+      <name>x_1920519_dark_s_0_store_operational_issue</name>
+      <element>issue_category</element>
+      <label>Equipment Breakdown</label>
+      <value>equipment_breakdown</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>75d54f10cf54467c87235feb989727b2</sys_id>
+      <name>x_1920519_dark_s_0_store_operational_issue</name>
+      <element>issue_category</element>
+      <label>Safety Hazard</label>
+      <value>safety_hazard</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>312d93fd847f4ca0bf55b6af46fd9081</sys_id>
+      <name>x_1920519_dark_s_0_store_operational_issue</name>
+      <element>issue_category</element>
+      <label>Staffing Issue</label>
+      <value>staffing_issue</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>880fbab35ef741e5a8bd43d5f2d5c771</sys_id>
+      <name>x_1920519_dark_s_0_store_operational_issue</name>
+      <element>issue_category</element>
+      <label>Facility Damage</label>
+      <value>facility_damage</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>2e3c2c5361a34cd7914ca06449b65ad5</sys_id>
+      <name>x_1920519_dark_s_0_store_operational_issue</name>
+      <element>issue_category</element>
+      <label>IT System Failure</label>
+      <value>it_system_failure</value>
+      <sequence>4</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>3e8aa6fea42e4c96bf6a1c73476e498d</sys_id>
+      <name>x_1920519_dark_s_0_store_operational_issue</name>
+      <element>issue_category</element>
+      <label>Other</label>
+      <value>other</value>
+      <sequence>5</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>a85e4092f11f435b90fea15360d12d8e</sys_id>
+      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+      <name>x_1920519_dark_s_0_store_operational_issue</name>
+      <element>issue_category</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="performance_rating" table="x_1920519_dark_s_0_picker_performance">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>a2e899607a5643f1990e5bd0e430e18a</sys_id>
+      <name>x_1920519_dark_s_0_picker_performance</name>
+      <element>performance_rating</element>
+      <label>Excellent</label>
+      <value>excellent</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>5e7da392438e4976a13f842c8839937d</sys_id>
+      <name>x_1920519_dark_s_0_picker_performance</name>
+      <element>performance_rating</element>
+      <label>Good</label>
+      <value>good</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>d3f8dd74524c46cfbb92022e7b9306f5</sys_id>
+      <name>x_1920519_dark_s_0_picker_performance</name>
+      <element>performance_rating</element>
+      <label>Average</label>
+      <value>average</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>70efc4427c1e45a69dbc2d4287cdf6d7</sys_id>
+      <name>x_1920519_dark_s_0_picker_performance</name>
+      <element>performance_rating</element>
+      <label>Below Average</label>
+      <value>below_average</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>571993e204b34845b1d03cd2c73a667b</sys_id>
+      <name>x_1920519_dark_s_0_picker_performance</name>
+      <element>performance_rating</element>
+      <label>Needs Improvement</label>
+      <value>needs_improvement</value>
+      <sequence>4</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>32e9f4ce8252451bb8f3879647dff727</sys_id>
+      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+      <name>x_1920519_dark_s_0_picker_performance</name>
+      <element>performance_rating</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

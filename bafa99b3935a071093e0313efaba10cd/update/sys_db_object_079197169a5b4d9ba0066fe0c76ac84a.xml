@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
+  <sys_db_object action="INSERT_OR_UPDATE">
+    <sys_id>079197169a5b4d9ba0066fe0c76ac84a</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>sys_db_object_079197169a5b4d9ba0066fe0c76ac84a</sys_update_name>
+    <access>public</access>
+    <actions_access>false</actions_access>
+    <alter_access>false</alter_access>
+    <caller_access/>
+    <client_scripts_access>false</client_scripts_access>
+    <create_access>true</create_access>
+    <create_access_controls>false</create_access_controls>
+    <delete_access>true</delete_access>
+    <is_extendable>true</is_extendable>
+    <label>Store Operational Issue</label>
+    <live_feed_enabled>false</live_feed_enabled>
+    <name>x_1920519_dark_s_0_store_operational_issue</name>
+    <number_ref category="x_1920519_dark_s_0_store_operational_issue" prefix="SOI">3b040349c5c7456494bbfadcf7503b0d</number_ref>
+    <read_access>true</read_access>
+    <scriptable_table>false</scriptable_table>
+    <super_class name="task">6dbb59ff297b420991e6354ed4575152</super_class>
+    <update_access>true</update_access>
+    <user_role/>
+    <ws_access>true</ws_access>
+  </sys_db_object>
+</record_update>
