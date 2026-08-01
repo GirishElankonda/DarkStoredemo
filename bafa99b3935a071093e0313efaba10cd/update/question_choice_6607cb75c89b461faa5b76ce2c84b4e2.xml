@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+  <question_choice action="INSERT_OR_UPDATE">
+    <sys_id>6607cb75c89b461faa5b76ce2c84b4e2</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>question_choice_6607cb75c89b461faa5b76ce2c84b4e2</sys_update_name>
+    <inactive>false</inactive>
+    <order>5</order>
+    <question cat_item="fb9228dd38e840a0a3a2a5644f5aa7af" name="complaint_type" variable_set="NULL">4b59b09f3008492dbe0ae50360ce0281</question>
+    <text>Quality Issue</text>
+    <value>quality_issue</value>
+  </question_choice>
+</record_update>

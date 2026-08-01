@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+  <sp_widget action="INSERT_OR_UPDATE">
+    <sys_id>e9ecdac1af504dcfba46ab106b92fcc1</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>sp_widget_e9ecdac1af504dcfba46ab106b92fcc1</sys_update_name>
+    <category>custom</category>
+    <client_script><![CDATA[api.controller = function($rootScope) {
+    var c = this;
+
+    c.submitting = false;
+    c.form = {
+        complaint_type: '',
+        order_number: '',
+        dark_store_location: '',
+        delivery_zone: '',
+        short_description: '',
+        description: ''
+    };
+
+    c.submit = function() {
+        if (!c.form.complaint_type || !c.form.order_number || !c.form.short_description) {
+            c.data.message = 'Please fill in all required fields.';
+            c.data.success = false;
+            return;
+        }
+        c.submitting = true;
+        c.data.message = '';
+        c.server.get({
+            action: 'submit',
+            complaint_type: c.form.complaint_type,
+            order_number: c.form.order_number,
+            dark_store_location: c.form.dark_store_location,
+            delivery_zone: c.form.delivery_zone,
+            short_description: c.form.short_description,
+            description: c.form.description
+        }).then(function(r) {
+            c.data = r.data;
+            if (r.data.success) {
+                c.form = {
+                    complaint_type: '',
+                    order_number: '',
+                    dark_store_location: '',
+                    delivery_zone: '',
+                    short_description: '',
+                    description: ''
+                };
+                $rootScope.$broadcast('sp.issue.created');
+            }
+            c.submitting = false;
+        }, function() {
+            c.data.message = 'An error occurred. Please try again.';
+            c.data.success = false;
+            c.submitting = false;
+        });
+    };
+};
+]]></client_script>
+    <controller_as>c</controller_as>
+    <css><![CDATA[.sp-textarea {
+    border-radius: $border-radius-base;
+    border: 1px solid $border-tertiary;
+    padding: 12px;
+    font-size: $font-size-base;
+    resize: vertical;
+    min-height: 100px;
+    transition: border-color 0.15s;
+    &:focus {
+        border-color: $brand-primary;
+        box-shadow: 0 0 0 3px rgba($brand-primary, 0.15);
+        outline: none;
+    }
+}
+.sp-btn-primary {
+    height: 44px;
+    padding: 0 20px;
+    border-radius: $border-radius-base;
+    font-size: $font-size-base;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.15s, box-shadow 0.15s;
+    cursor: pointer;
+    border: none;
+    background: $brand-primary;
+    color: $btn-primary-color;
+    &:hover:not(:disabled) {
+        background: $brand-primary-dark;
+        box-shadow: 0 2px 8px rgba($brand-primary, 0.3);
+        color: $btn-primary-color;
+    }
+    &:disabled {
+        opacity: 0.55;
+        cursor: not-allowed;
+    }
+}
+.sp-btn-group {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 24px;
+    flex-wrap: wrap;
+}
+@keyframes sp-spin {
+    to { transform: rotate(360deg); }
+}
+.sp-spin {
+    animation: sp-spin 0.8s linear infinite;
+}
+]]></css>
+    <data_table>sp_instance</data_table>
+    <demo_data/>
+    <description/>
+    <docs/>
+    <field_list/>
+    <has_preview>false</has_preview>
+    <id>dark_store_dp_issue_form</id>
+    <internal>false</internal>
+    <link>function link(scope, element, attrs, controller) {
+}</link>
+    <name>Dark Store - Issue Report Form</name>
+    <option_schema/>
+    <public>false</public>
+    <roles/>
+    <script><![CDATA[(function() {
+    data.success = false;
+    data.message = '';
+    data.complaint_types = [];
+    data.locations = [];
+    data.zones = [];
+
+    try {
+        // Handle form submission
+        if (input && input.action === 'submit') {
+            var gr = new GlideRecord('x_1920519_dark_s_0_order_complaint_case');
+            gr.initialize();
+            gr.setValue('complaint_type', input.complaint_type);
+            gr.setValue('order_number', input.order_number);
+            gr.setValue('short_description', input.short_description);
+            gr.setValue('description', input.description);
+            if (input.dark_store_location) {
+                gr.setValue('dark_store_location', input.dark_store_location);
+            }
+            if (input.delivery_zone) {
+                gr.setValue('delivery_zone', input.delivery_zone);
+            }
+            gr.setValue('caller_id', gs.getUserID());
+            var id = gr.insert();
+            data.success = !!id;
+            data.message = id ? 'Issue ' + gr.getValue('number') + ' created successfully.' : 'Failed to create issue. Please try again.';
+            return;
+        }
+
+        // Load complaint type choices
+        data.complaint_types = [
+            { value: 'late_delivery', label: 'Late Delivery' },
+            { value: 'wrong_items', label: 'Wrong Items' },
+            { value: 'damaged_items', label: 'Damaged Items' },
+            { value: 'missing_items', label: 'Missing Items' },
+            { value: 'quality_issue', label: 'Quality Issue' },
+            { value: 'billing_error', label: 'Billing Error' },
+            { value: 'other', label: 'Other' }
+        ];
+
+        // Load dark store locations
+        var locGr = new GlideRecord('x_1920519_dark_s_0_dark_store_location');
+        locGr.addQuery('status', 'active');
+        locGr.orderBy('name');
+        locGr.setLimit(100);
+        locGr.query();
+        while (locGr.next()) {
+            data.locations.push({
+                sys_id: locGr.getUniqueValue(),
+                name: locGr.getValue('name') + ''
+            });
+        }
+
+        // Load delivery zones
+        var zoneGr = new GlideRecord('x_1920519_dark_s_0_delivery_zone');
+        zoneGr.addQuery('status', 'active');
+        zoneGr.orderBy('name');
+        zoneGr.setLimit(100);
+        zoneGr.query();
+        while (zoneGr.next()) {
+            data.zones.push({
+                sys_id: zoneGr.getUniqueValue(),
+                name: zoneGr.getValue('name') + ''
+            });
+        }
+    } catch (e) {
+        gs.error('Dark Store Issue Form Widget error: ' + e.message);
+        data.message = 'An error occurred loading the form.';
+    }
+})();
+]]></script>
+    <servicenow>false</servicenow>
+    <template><![CDATA[<div class="panel panel-default">
+    <div class="panel-heading">
+        <h3 class="panel-title">
+            <span class="glyphicon glyphicon-exclamation-sign"></span>
+            Report Operational Issue
+        </h3>
+    </div>
+    <div class="panel-body">
+        <div class="alert alert-success alert-dismissible" ng-if="c.data.success && c.data.message" role="alert">
+            <button type="button" class="close" ng-click="c.data.message=null" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            <span class="glyphicon glyphicon-ok-circle"></span>
+            {{c.data.message}}
+        </div>
+        <div class="alert alert-danger alert-dismissible" ng-if="!c.data.success && c.data.message" role="alert">
+            <button type="button" class="close" ng-click="c.data.message=null" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            <span class="glyphicon glyphicon-exclamation-sign"></span>
+            {{c.data.message}}
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 col-xs-12">
+                <div class="form-group" ng-class="{'has-error': !c.form.complaint_type && c.submitted}">
+                    <label class="control-label" for="complaint_type">Complaint Type <span class="text-danger">*</span></label>
+                    <select class="form-control" id="complaint_type" ng-model="c.form.complaint_type">
+                        <option value="">— Select Type —</option>
+                        <option ng-repeat="type in c.data.complaint_types track by type.value" value="{{type.value}}">{{type.label}}</option>
+                    </select>
+                </div>
+            </div>
+            <div class="col-md-6 col-xs-12">
+                <div class="form-group" ng-class="{'has-error': !c.form.order_number && c.submitted}">
+                    <label class="control-label" for="order_number">Order Number <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control" id="order_number" ng-model="c.form.order_number" placeholder="Enter order number" />
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 col-xs-12">
+                <div class="form-group">
+                    <label class="control-label" for="dark_store_location">Dark Store Location</label>
+                    <select class="form-control" id="dark_store_location" ng-model="c.form.dark_store_location">
+                        <option value="">— Select Location —</option>
+                        <option ng-repeat="loc in c.data.locations track by loc.sys_id" value="{{loc.sys_id}}">{{loc.name}}</option>
+                    </select>
+                </div>
+            </div>
+            <div class="col-md-6 col-xs-12">
+                <div class="form-group">
+                    <label class="control-label" for="delivery_zone">Delivery Zone</label>
+                    <select class="form-control" id="delivery_zone" ng-model="c.form.delivery_zone">
+                        <option value="">— Select Zone —</option>
+                        <option ng-repeat="zone in c.data.zones track by zone.sys_id" value="{{zone.sys_id}}">{{zone.name}}</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-group" ng-class="{'has-error': !c.form.short_description && c.submitted}">
+            <label class="control-label" for="short_description">Short Description <span class="text-danger">*</span></label>
+            <input type="text" class="form-control" id="short_description" ng-model="c.form.short_description" placeholder="Brief summary of the issue" />
+        </div>
+
+        <div class="form-group">
+            <label class="control-label" for="description">Description</label>
+            <textarea class="form-control sp-textarea" id="description" ng-model="c.form.description" placeholder="Provide additional details about the issue" rows="4"></textarea>
+        </div>
+
+        <div class="sp-btn-group">
+            <button type="button" class="btn btn-primary sp-btn-primary" ng-click="c.submitted=true; c.submit()" ng-disabled="c.submitting || !c.form.complaint_type || !c.form.order_number || !c.form.short_description">
+                <span class="glyphicon glyphicon-ok" ng-if="!c.submitting"></span>
+                <span class="glyphicon glyphicon-refresh" ng-if="c.submitting" ng-class="{'sp-spin': c.submitting}"></span>
+                {{c.submitting ? 'Submitting...' : 'Submit Issue'}}
+            </button>
+        </div>
+    </div>
+</div>
+]]></template>
+  </sp_widget>
+</record_update>
