@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="status" table="x_1920519_dark_s_0_dark_store_location">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>eb6042340b004b1a8461553c4166fe05</sys_id>
+      <name>x_1920519_dark_s_0_dark_store_location</name>
+      <element>status</element>
+      <label>Active</label>
+      <value>active</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>6d03ac92e1e54487804bbf19fd003370</sys_id>
+      <name>x_1920519_dark_s_0_dark_store_location</name>
+      <element>status</element>
+      <label>Inactive</label>
+      <value>inactive</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>8b24123032ba43f98f5869e2c80e365f</sys_id>
+      <name>x_1920519_dark_s_0_dark_store_location</name>
+      <element>status</element>
+      <label>Under Maintenance</label>
+      <value>under_maintenance</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>c180b700fd204f8d90a83f2637db3c57</sys_id>
+      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+      <name>x_1920519_dark_s_0_dark_store_location</name>
+      <element>status</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

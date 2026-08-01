@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="complaint_type" table="x_1920519_dark_s_0_order_complaint_case">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>983bafa83e894fc689bfd4cd4148d6ac</sys_id>
+      <name>x_1920519_dark_s_0_order_complaint_case</name>
+      <element>complaint_type</element>
+      <label>Late Delivery</label>
+      <value>late_delivery</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>49c2d7ab78af4792850405ae2c19933c</sys_id>
+      <name>x_1920519_dark_s_0_order_complaint_case</name>
+      <element>complaint_type</element>
+      <label>Wrong Items</label>
+      <value>wrong_items</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>35e693c6d6504384a1609e814b37859c</sys_id>
+      <name>x_1920519_dark_s_0_order_complaint_case</name>
+      <element>complaint_type</element>
+      <label>Damaged Items</label>
+      <value>damaged_items</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>d40b21bf64f247378d7200b50e6dcd6b</sys_id>
+      <name>x_1920519_dark_s_0_order_complaint_case</name>
+      <element>complaint_type</element>
+      <label>Missing Items</label>
+      <value>missing_items</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>ff758a6890064d5ea17abbbff7ebdbf5</sys_id>
+      <name>x_1920519_dark_s_0_order_complaint_case</name>
+      <element>complaint_type</element>
+      <label>Quality Issue</label>
+      <value>quality_issue</value>
+      <sequence>4</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>9b8cfb5302044455ac3debfed887f374</sys_id>
+      <name>x_1920519_dark_s_0_order_complaint_case</name>
+      <element>complaint_type</element>
+      <label>Billing Error</label>
+      <value>billing_error</value>
+      <sequence>5</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>c8b9bb7ed849450886a2f73b06dd9231</sys_id>
+      <name>x_1920519_dark_s_0_order_complaint_case</name>
+      <element>complaint_type</element>
+      <label>Other</label>
+      <value>other</value>
+      <sequence>6</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>0ea5f90a0acc46338befee4be8cb3c0c</sys_id>
+      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+      <name>x_1920519_dark_s_0_order_complaint_case</name>
+      <element>complaint_type</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

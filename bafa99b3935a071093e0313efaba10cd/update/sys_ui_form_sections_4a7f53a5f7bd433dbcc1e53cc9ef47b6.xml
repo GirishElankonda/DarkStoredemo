@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_ui_form_sections form_id="4a7f53a5f7bd433dbcc1e53cc9ef47b6" sys_domain="global" table="x_1920519_dark_s_0_dark_store_location">
+    <sys_ui_form_section action="INSERT_OR_UPDATE">
+      <position>0</position>
+      <sys_id>775efe4191594b8ca9df7bb0da157d24</sys_id>
+      <sys_ui_form display_value="x_1920519_dark_s_0_dark_store_location" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">4a7f53a5f7bd433dbcc1e53cc9ef47b6</sys_ui_form>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+    </sys_ui_form_section>
+    <sys_ui_form action="INSERT_OR_UPDATE">
+      <name>x_1920519_dark_s_0_dark_store_location</name>
+      <roles/>
+      <sys_id>4a7f53a5f7bd433dbcc1e53cc9ef47b6</sys_id>
+      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+      <sys_user/>
+      <view display_value="Default view" name="NULL">Default view</view>
+      <view_name/>
+    </sys_ui_form>
+  </sys_ui_form_sections>
+</record_update>

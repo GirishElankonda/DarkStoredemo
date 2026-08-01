@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_ui_section caption="General" section_id="635285469e4d4ffcbe0f7d0970fccec7" sys_domain="global" table="x_1920519_dark_s_0_dark_store_location" view="">
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.begin_split</element>
+      <position>0</position>
+      <sys_id>6addb8629df94a4ba34a5e8cf73e4d69</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+      <sys_user/>
+      <type>.begin_split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>name</element>
+      <position>1</position>
+      <sys_id>1e851583dd16462087849bb1949159b1</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>store_code</element>
+      <position>2</position>
+      <sys_id>394f774efd1a435fb7b0860e8a3882c2</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>status</element>
+      <position>3</position>
+      <sys_id>488c7a83310c4f6992295cfac84b8b32</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.split</element>
+      <position>4</position>
+      <sys_id>651692ce63444db5810325fb5bd8c0a6</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+      <sys_user/>
+      <type>.split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>capacity</element>
+      <position>5</position>
+      <sys_id>50fe3ee42305403d97821303080e3d6a</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.end_split</element>
+      <position>6</position>
+      <sys_id>a793785e006f4d08bd92b3e1d3b507f5</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+      <sys_user/>
+      <type>.end_split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>address</element>
+      <position>7</position>
+      <sys_id>ccd3f359536349f899bca9a2352a5ca2</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.begin_split</element>
+      <position>8</position>
+      <sys_id>4a3c5f7e226a4465b90176198b27f54f</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+      <sys_user/>
+      <type>.begin_split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>city</element>
+      <position>9</position>
+      <sys_id>e153d847cb2d476bbcc22648a7e39a9e</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>state</element>
+      <position>10</position>
+      <sys_id>073c7d6b3ba1456ca48ee7aaf565ab12</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.split</element>
+      <position>11</position>
+      <sys_id>c0e187ca050f4dbe8808910b4752b136</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+      <sys_user/>
+      <type>.split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>zip_code</element>
+      <position>12</position>
+      <sys_id>1599fa097dc54c2b8818518c130eefc5</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.end_split</element>
+      <position>13</position>
+      <sys_id>5fee5b5a4e574b17858260e5ba9fb5bb</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_location" sys_domain="global" view="Default view">635285469e4d4ffcbe0f7d0970fccec7</sys_ui_section>
+      <sys_user/>
+      <type>.end_split</type>
+    </sys_ui_element>
+    <sys_ui_section action="INSERT_OR_UPDATE">
+      <caption>General</caption>
+      <header>false</header>
+      <name>x_1920519_dark_s_0_dark_store_location</name>
+      <roles/>
+      <sys_domain>global</sys_domain>
+      <sys_id>635285469e4d4ffcbe0f7d0970fccec7</sys_id>
+      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+      <sys_user/>
+      <title>false</title>
+      <view_name/>
+      <view display_value="Default view" name="NULL">Default view</view>
+    </sys_ui_section>
+  </sys_ui_section>
+</record_update>
