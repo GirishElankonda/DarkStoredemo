@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="par_dashboard">
+  <par_dashboard action="INSERT_OR_UPDATE">
+    <sys_id>b6e0dc12a81e41468d0d3eb5cc59221f</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>par_dashboard_b6e0dc12a81e41468d0d3eb5cc59221f</sys_update_name>
+    <active>true</active>
+    <certified>true</certified>
+    <description>Executive dashboard for leadership to correlate complaint spikes with specific dark stores and delivery zones in real-time. Provides actionable insights into operational hotspots and trend analysis.</description>
+    <name>Operations Command Dashboard</name>
+  </par_dashboard>
+</record_update>
