@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+  <sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE">
+    <sys_id>d16460fcebe04b27a04382d8f6882779</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>sys_ux_applicability_m2m_list_d16460fcebe04b27a04382d8f6882779</sys_update_name>
+    <active>true</active>
+    <applicability>88224307916c45139061a118cb9001dd</applicability>
+    <list>96b6cfac2f9d40cf9b0af6d4bdc88c5a</list>
+    <order>0</order>
+  </sys_ux_applicability_m2m_list>
+</record_update>

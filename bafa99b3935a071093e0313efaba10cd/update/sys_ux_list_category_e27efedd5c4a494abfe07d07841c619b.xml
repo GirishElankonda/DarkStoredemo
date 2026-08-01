@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_list_category">
+  <sys_ux_list_category action="INSERT_OR_UPDATE">
+    <sys_id>e27efedd5c4a494abfe07d07841c619b</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>sys_ux_list_category_e27efedd5c4a494abfe07d07841c619b</sys_update_name>
+    <active>true</active>
+    <configuration>c41839cde4554518a9e7956dd969c73c</configuration>
+    <description/>
+    <order>400</order>
+    <title>Reports &amp; Analytics</title>
+  </sys_ux_list_category>
+</record_update>

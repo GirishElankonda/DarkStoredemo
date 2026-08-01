@@ -6,7 +6,7 @@
     <active>true</active>
     <configuration>c41839cde4554518a9e7956dd969c73c</configuration>
     <description/>
-    <order>10</order>
-    <title>Order Complaints</title>
+    <order>100</order>
+    <title>Complaint Management</title>
   </sys_ux_list_category>
 </record_update>

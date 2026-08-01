@@ -4,8 +4,8 @@
     <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
     <sys_update_name>sys_ux_list_916379eced0b4a99b7158369871260dd</sys_update_name>
     <active>true</active>
-    <category>f035b653b714414ba06f36ae638bbec8</category>
-    <columns>partner_id,issue_type,status,related_dark_store</columns>
+    <category>0c0414a578d64c84a82508b79db261c6</category>
+    <columns>partner_id,issue_type,status,related_dark_store,sys_created_on</columns>
     <condition>status=new^ORstatus=in_progress^EQ</condition>
     <configuration>c41839cde4554518a9e7956dd969c73c</configuration>
     <enable_infinite_scroll>false</enable_infinite_scroll>
@@ -57,11 +57,11 @@
     <list_attributes/>
     <live_updates>off</live_updates>
     <max_characters>4000</max_characters>
-    <order>10</order>
+    <order>100</order>
     <override_word_wrap_user_pref>false</override_word_wrap_user_pref>
     <roles/>
     <table>x_1920519_dark_s_0_delivery_partner_incident</table>
-    <title>Active Incidents</title>
+    <title>Active Delivery Incidents</title>
     <view/>
     <word_wrap>false</word_wrap>
   </sys_ux_list>
