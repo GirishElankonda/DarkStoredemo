@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="status" table="x_1920519_dark_s_0_store_operational_issues">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>37097414e8984303baa18e109ae1d039</sys_id>
+      <name>x_1920519_dark_s_0_store_operational_issues</name>
+      <element>status</element>
+      <label>Open</label>
+      <value>open</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>fd7331408f5e44268daa9c69321de66b</sys_id>
+      <name>x_1920519_dark_s_0_store_operational_issues</name>
+      <element>status</element>
+      <label>Work in Progress</label>
+      <value>work_in_progress</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>84cb2edc70ca45edaaf0ab9559e117eb</sys_id>
+      <name>x_1920519_dark_s_0_store_operational_issues</name>
+      <element>status</element>
+      <label>Pending</label>
+      <value>pending</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>ea5af4c5add6427189b4c9455dad8d86</sys_id>
+      <name>x_1920519_dark_s_0_store_operational_issues</name>
+      <element>status</element>
+      <label>Closed</label>
+      <value>closed</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>3242aaea0752493387811c081cdbfc5a</sys_id>
+      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+      <name>x_1920519_dark_s_0_store_operational_issues</name>
+      <element>status</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

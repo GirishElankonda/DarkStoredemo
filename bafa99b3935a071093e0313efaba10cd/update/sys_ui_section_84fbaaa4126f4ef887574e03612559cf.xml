@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_ui_section caption="General" section_id="84fbaaa4126f4ef887574e03612559cf" sys_domain="global" table="x_1920519_dark_s_0_delivery_partner_incident" view="">
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.begin_split</element>
+      <position>0</position>
+      <sys_id>700a2d1017484a979a4bfbfc60914e2c</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_partner_incident" sys_domain="global" view="Default view">84fbaaa4126f4ef887574e03612559cf</sys_ui_section>
+      <sys_user/>
+      <type>.begin_split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>partner_id</element>
+      <position>1</position>
+      <sys_id>9e3a6b8e90244e7d9d7a465101ba8c47</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_partner_incident" sys_domain="global" view="Default view">84fbaaa4126f4ef887574e03612559cf</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>issue_type</element>
+      <position>2</position>
+      <sys_id>38a780f27bd447e3b53e48d84fbb4b96</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_partner_incident" sys_domain="global" view="Default view">84fbaaa4126f4ef887574e03612559cf</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.split</element>
+      <position>3</position>
+      <sys_id>74969a2f75574e31bbbc85db7875c092</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_partner_incident" sys_domain="global" view="Default view">84fbaaa4126f4ef887574e03612559cf</sys_ui_section>
+      <sys_user/>
+      <type>.split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>status</element>
+      <position>4</position>
+      <sys_id>c10924cf7e09495b8f86cb6ad1feb5f0</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_partner_incident" sys_domain="global" view="Default view">84fbaaa4126f4ef887574e03612559cf</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>related_dark_store</element>
+      <position>5</position>
+      <sys_id>c40c2d02e8294b1282336ceaa92f6cba</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_partner_incident" sys_domain="global" view="Default view">84fbaaa4126f4ef887574e03612559cf</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.end_split</element>
+      <position>6</position>
+      <sys_id>41a3771802dd4a7781bee56644b6aa73</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_partner_incident" sys_domain="global" view="Default view">84fbaaa4126f4ef887574e03612559cf</sys_ui_section>
+      <sys_user/>
+      <type>.end_split</type>
+    </sys_ui_element>
+    <sys_ui_section action="INSERT_OR_UPDATE">
+      <caption>General</caption>
+      <header>false</header>
+      <name>x_1920519_dark_s_0_delivery_partner_incident</name>
+      <roles/>
+      <sys_domain>global</sys_domain>
+      <sys_id>84fbaaa4126f4ef887574e03612559cf</sys_id>
+      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+      <sys_user/>
+      <title>false</title>
+      <view_name/>
+      <view display_value="Default view" name="NULL">Default view</view>
+    </sys_ui_section>
+  </sys_ui_section>
+</record_update>

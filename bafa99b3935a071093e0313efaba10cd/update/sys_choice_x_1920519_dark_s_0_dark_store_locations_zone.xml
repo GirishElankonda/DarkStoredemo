@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="zone" table="x_1920519_dark_s_0_dark_store_locations">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>971088f8313a434690f2e78e164a0719</sys_id>
+      <name>x_1920519_dark_s_0_dark_store_locations</name>
+      <element>zone</element>
+      <label>North</label>
+      <value>north</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>f6672dd3f339428db187e0815a63fb78</sys_id>
+      <name>x_1920519_dark_s_0_dark_store_locations</name>
+      <element>zone</element>
+      <label>South</label>
+      <value>south</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>4451835808ab4f128e4374807ca7280d</sys_id>
+      <name>x_1920519_dark_s_0_dark_store_locations</name>
+      <element>zone</element>
+      <label>East</label>
+      <value>east</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>9353d92522d04d8fab8a37febb613c18</sys_id>
+      <name>x_1920519_dark_s_0_dark_store_locations</name>
+      <element>zone</element>
+      <label>West</label>
+      <value>west</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>712f7d6f7417467f9c6106f16d1cea1c</sys_id>
+      <name>x_1920519_dark_s_0_dark_store_locations</name>
+      <element>zone</element>
+      <label>Central</label>
+      <value>central</value>
+      <sequence>4</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>25b468a392694ceca4369595f8cc641e</sys_id>
+      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+      <name>x_1920519_dark_s_0_dark_store_locations</name>
+      <element>zone</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

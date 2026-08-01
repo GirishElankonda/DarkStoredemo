@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="status" table="x_1920519_dark_s_0_delivery_partner_incident">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>46cea84fcfc243ed951eac649e49629b</sys_id>
+      <name>x_1920519_dark_s_0_delivery_partner_incident</name>
+      <element>status</element>
+      <label>New</label>
+      <value>new</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>ada8c6b300b74f0d96fbbf264c75e396</sys_id>
+      <name>x_1920519_dark_s_0_delivery_partner_incident</name>
+      <element>status</element>
+      <label>In Progress</label>
+      <value>in_progress</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>119e36366dfb469d8170de0164301db4</sys_id>
+      <name>x_1920519_dark_s_0_delivery_partner_incident</name>
+      <element>status</element>
+      <label>Resolved</label>
+      <value>resolved</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>a1316b1e7d1b4db0b1f0be331800d8f2</sys_id>
+      <name>x_1920519_dark_s_0_delivery_partner_incident</name>
+      <element>status</element>
+      <label>Closed</label>
+      <value>closed</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>a89132c4ecd14130891379bb1a35981c</sys_id>
+      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+      <name>x_1920519_dark_s_0_delivery_partner_incident</name>
+      <element>status</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

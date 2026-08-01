@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_ui_section caption="General" section_id="898ddab844234f7b8c209cea48c0044e" sys_domain="global" table="x_1920519_dark_s_0_store_operational_issues" view="">
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.begin_split</element>
+      <position>0</position>
+      <sys_id>77c7d52782354e00896e6b5b8639b281</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_store_operational_issues" sys_domain="global" view="Default view">898ddab844234f7b8c209cea48c0044e</sys_ui_section>
+      <sys_user/>
+      <type>.begin_split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>issue_category</element>
+      <position>1</position>
+      <sys_id>4586a64df8684eea80d34e45d439c32c</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_store_operational_issues" sys_domain="global" view="Default view">898ddab844234f7b8c209cea48c0044e</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>status</element>
+      <position>2</position>
+      <sys_id>bf92dabd2f6745ada511e113d69918ab</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_store_operational_issues" sys_domain="global" view="Default view">898ddab844234f7b8c209cea48c0044e</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.split</element>
+      <position>3</position>
+      <sys_id>5c2a87fa04734a0e8087797bad110d02</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_store_operational_issues" sys_domain="global" view="Default view">898ddab844234f7b8c209cea48c0044e</sys_ui_section>
+      <sys_user/>
+      <type>.split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>related_dark_store</element>
+      <position>4</position>
+      <sys_id>2923839c85114faabb196eaa20e5495b</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_store_operational_issues" sys_domain="global" view="Default view">898ddab844234f7b8c209cea48c0044e</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.end_split</element>
+      <position>5</position>
+      <sys_id>b54f5c55db57484cb1304bdea31b54d6</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_store_operational_issues" sys_domain="global" view="Default view">898ddab844234f7b8c209cea48c0044e</sys_ui_section>
+      <sys_user/>
+      <type>.end_split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>description</element>
+      <position>6</position>
+      <sys_id>b23e34e209304fffbb8fa0e06e0e4630</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_store_operational_issues" sys_domain="global" view="Default view">898ddab844234f7b8c209cea48c0044e</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_section action="INSERT_OR_UPDATE">
+      <caption>General</caption>
+      <header>false</header>
+      <name>x_1920519_dark_s_0_store_operational_issues</name>
+      <roles/>
+      <sys_domain>global</sys_domain>
+      <sys_id>898ddab844234f7b8c209cea48c0044e</sys_id>
+      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+      <sys_user/>
+      <title>false</title>
+      <view_name/>
+      <view display_value="Default view" name="NULL">Default view</view>
+    </sys_ui_section>
+  </sys_ui_section>
+</record_update>
