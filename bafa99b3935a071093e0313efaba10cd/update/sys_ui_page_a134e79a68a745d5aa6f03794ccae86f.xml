@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_page">
+  <sys_ui_page action="INSERT_OR_UPDATE">
+    <sys_id>a134e79a68a745d5aa6f03794ccae86f</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>sys_ui_page_a134e79a68a745d5aa6f03794ccae86f</sys_update_name>
+    <name>exec_kpi_dashboard</name>
+    <endpoint>x_1920519_dark_s_0_exec_kpi_dashboard.do</endpoint>
+    <direct>true</direct>
+    <html>
+      <![CDATA[
+<!-- @fluent-import-html WARNING: This file was imported from the output of a static build. Modifications of any kind are likely to result in unintended behavior. In most cases, you should edit the source file of the HTML imported below. If you are absolutely certain you want to take control of this HTML, you can remove this comment to prevent the SDK from regenerating it. However, you will then be responsible for the management of this HTML in your Fluent file. -->
+<html class="-polaris">
+  <head>
+    <title>Executive KPI Dashboard</title>
+    <!-- @sdk:now-ux-globals -->
+    <!-- Resolved from sdk:now-ux-globals tag at NowSDK build time to support earlier Glide releases -->
+    <script>window.NOW = {};
+window.NOW.user = {};
+window.NOW.batch_glide_ajax_requests = false;
+window.NOW.isUsingPolaris = true;
+window.NOW.exclude_dark_theme = "false";
+window.g_ck = "$[gs.getSession().getSessionToken() || gs.getSessionToken()]";</script>
+    <!-- Include ServiceNow's required scripts -->
+    <g:requires name="scripts/doctype/functions_bootstrap14.js"></g:requires>
+    <g:requires name="scripts/lib/prototype.js"></g:requires>
+    <g:requires name="scripts/classes/ajax/GlideURL.js"></g:requires>
+    <g:requires name="scripts/doctype/CustomEventManager.js"></g:requires>
+    <g:requires name="scripts/classes/ajax/GlideAjax.js"></g:requires>
+    <g:requires name="scripts/classes/GlideUser.js"></g:requires>
+    <g2:client_script type="user"></g2:client_script>
+    <link rel="preload" href="/uxasset/set-cache-buster/$[UxFrameworkScriptables.getFlushTimestamp()].js" as="script"></link>
+    <g:requires name="scripts/polaris_theme_refresh_observer.js"></g:requires>
+    <link data-source-id="glide-theme" id="polarisberg_theme_variables" rel="stylesheet" href="/$uxappimmutables.do?sysparm_request_type=ux_theme$[AMP]sysparm_app_sys_id=c86a62e2c7022010099a308dc7c26022$[AMP]uxpcb=$[sn_ui.PolarisUI.getThemeVariableCssCacheKey()]"></link>
+    <script type="module" src="/uxasset/externals/@devsnc/library-uxf/index.jsdbx"></script>
+    <!-- @sdk:now-ux-globals -->
+    <script type="text/javascript">//<![CDATA[
+      (function () {
+        var testWorks = (function () {
+          try {
+            var result = Array.from(new Set([1, 2]));
+            return Array.isArray(result) && result.length === 2 && result[0] === 1;
+          } catch (e) {
+            return false;
+          }
+        })();
+        if (testWorks) return;
+        var originalArrayFrom = Array.from;
+        function specArrayFrom(arrayLike, mapFn, thisArg) {
+          if (arrayLike == null) throw new TypeError("Array.from requires an array-like or iterable object");
+          var C = this;
+          if (typeof C !== "function" || C === Window || C === Object) { C = Array; }
+          var mapping = typeof mapFn === "function";
+          var iterFn = arrayLike[Symbol.iterator];
+          if (typeof iterFn === "function") {
+            var result = [];
+            var i = 0;
+            var iterator = iterFn.call(arrayLike);
+            var step;
+            while (!(step = iterator.next()).done) {
+              result[i] = mapping ? mapFn.call(thisArg, step.value, i) : step.value;
+              i++;
+            }
+            result.length = i;
+            return result;
+          }
+          var items = Object(arrayLike);
+          var len = Math.min(Math.max(Number(items.length) || 0, 0), Number.MAX_SAFE_INTEGER);
+          var result = new C(len);
+          for (var k = 0; k < len; k++) {
+            result[k] = mapping ? mapFn.call(thisArg, items[k], k) : items[k];
+          }
+          result.length = len;
+          return result;
+        }
+        Array.from = function (arrayLike, mapFn, thisArg) {
+          if (arrayLike != null && typeof arrayLike[Symbol.iterator] === "function") {
+            try { return specArrayFrom.call(this, arrayLike, mapFn, thisArg); }
+            catch (e) { console.error("Array.from failed with error:", e); return originalArrayFrom.call(this, arrayLike, mapFn, thisArg); }
+          }
+          return originalArrayFrom.call(this, arrayLike, mapFn, thisArg);
+        };
+      })();
+      if (window.Element && Element.Methods) {
+        Element.Methods.remove = function (element) { element = $(element); if (element.parentNode) { element.parentNode.removeChild(element); } return element; };
+        Element.addMethods();
+      }
+      //]]]]>
+      <![CDATA[>
+    </script>
+    <script src="/uxasset/externals/x_1920519_dark_s_0/main.jsdbx?uxpcb=$[UxFrameworkScriptables.getFlushTimestamp()]" type="module"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>]]>
+    </html>
+  </sys_ui_page>
+  <sn_glider_source_artifact_m2m action="INSERT_OR_UPDATE">
+    <sys_id>b6fbdb39350a4233bb225c86b49e095b</sys_id>
+    <application_file>a134e79a68a745d5aa6f03794ccae86f</application_file>
+    <source_artifact>cbff4ba763e94a5f845786459b67044f</source_artifact>
+  </sn_glider_source_artifact_m2m>
+  <sn_glider_source_artifact action="INSERT_OR_UPDATE">
+    <sys_id>cbff4ba763e94a5f845786459b67044f</sys_id>
+    <name>x_1920519_dark_s_0_exec_kpi_dashboard.do - BYOUI Files</name>
+  </sn_glider_source_artifact>
+  <sys_attachment action="INSERT_OR_UPDATE">
+    <sys_id>e68b5b46cf13948f48684210722af6f9</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <table_sys_id>cbff4ba763e94a5f845786459b67044f</table_sys_id>
+    <table_name>sn_glider_source_artifact</table_name>
+    <file_name>x_1920519_dark_s_0_exec_kpi_dashboard.do - BYOUI Files.zip</file_name>
+    <content_type>application/zip</content_type>
+    <size_bytes>16969</size_bytes>
+    <size_compressed>7202</size_compressed>
+    <compressed>true</compressed>
+    <chunk_size_bytes>933336</chunk_size_bytes>
+    <hash>61c08ca647be6c069e681c31407345ca4a98f30ed42a2a7f3cbe5e54a42df0be</hash>
+    <average_image_color/>
+    <image_width/>
+    <image_height/>
+  </sys_attachment>
+  <sys_attachment_doc action="INSERT_OR_UPDATE">
+    <sys_id>e9c8d2019bf0dfffa3f60466d495294f</sys_id>
+    <sys_attachment>e68b5b46cf13948f48684210722af6f9</sys_attachment>
+    <position>0</position>
+    <data>UEsDBBQAAAAIAAAAIQSfvjC3cQIAAB0GAAASAAAAc3JjL2NsaWVudC9hcHAuY3NzjVTLbtswELznK4gEARxADCj50US9FD0U6KGXBj0HK3ElsZFEgaQSu4X/vUtafkR+pDYoiAtydmd2VvcSbJVpMJL9vWKsUS2vUJWVS1ksxGv1mYIZ5C+l0X0rU1arFsHw0oBU2LpJPJ1LLCN2IwpRJFMmbuk9hhim6AFu7zxAoVvHC2hUvUoZh66rkduVddhE7CshvvyA/Cnsv9HJiF0/YamR/fp+HbGfOtNOR8xCa7lFowqPmOtam5TdFOHnIx1IqdoyZcLvGjClasNmfXW1J/n8XCFINIHsJV6PItAyZQaTeB4xv6a0xP3j/G6IJ4uI+bVIQvwucM20IXxORTvdkIjdklldKzlcmRPG/iHuxSLc2lU/TejC7KFb+qhUtquBNCtqDIHfvXWqWPGcZKIqU2Y7yJFn6N4QW38CalW2XJGUNmU5nUGzbaE0uuOFqimUsqzuzYTSUPaRQE65GoM+oW1W/cGUJUNFIfQ2GOSTGGv9n17ZdI1eQADmIihAqNmLcnwPwPNadSlzuHSHB/ze06hJhWACZ8gaHRhK8b6CdwAjlrbPThKNZxuiA/bpps1DxVvedIMJ/z9K0qCDkOCokWfaVALVGy98CSOovpPgcDOkh+WSXT4sd3bcZIOFQVsdjcEZkz4cWPtjT8cbfS7MKLlpoLkbGG+SnsQ4NNrAcTpw7I31gJ1WW71C65VTmtqwp0ElJJYhWDzHO63064mPwAU6I5xhAAPCjtVM7GaXjn9pUCpgkwaW/E1JV9HALPzEhUtnPklEnBzCpTKYb2iRin0TRnvkmnDQOjDB9QdlJIOFt3YaLLIeZT2kcOL2mjj8A1BLAwQUAAAACAAAACEEe9CoEIoCAABHBgAAEgAAAHNyYy9jbGllbnQvYXBwLnRzeI1US27bMBDd+xQDLQIZcOxm00ViGwjatAgSFEXSroIgmFCjmggtCiSVDwxte6nepifpkPpRbVzEC4OamffmzeNHbkttHFwRCjeDHVSWrh06mvnVWZ6TcFBDbvQWEuOLkpNJi9lBTk5sTpW6KKWdAf9fka3UAJgvLJlHKcguOHndrAcCjn02MuuLheZ4QYUL5T411HIay3IurOXYhJ5DMKMcfb+8KoSTuoDTskynsJsACF1YBzcPQZkl5yXewqqfb9mrvbldpze305MBpDRmsvgRcJfNOoamzlQ0qkfrvpcZp7IGM3yPcEnCKIb1zqYsdrUOegF814/oMA3UHbksHNuGinmY+bz9SrviGbx/x78WYshVpoCGVShC0wM6nlBZzyBMzEu0L4UYDBxEtKoGC4axAZx5afOdTp4WWSM+oeT9iM5FN06gCgFfGgcju9KCnoD7UzqdO32pBSr6Jrfsn/EKpi2sBoHcAVIyphPaCNGK5hzUJk0+oVSUgdONHLj4em6Pkxl4TEeTywKVGmaJps1R2W7c2nvm3eoMDtFlJh/ZZbT2C25plWRoN/caTZasW7rlhjAj82rR3V2T7Iv/Q9jVHvKIju9HhPFNjvaAnHSKkvXZM4nKyUfyFrC7bX652ByNeMo9NLa6b5miavBPhjp0vDmgSzLojw8f0y3xVgkb8y7KaMQFz/imiZkIRx130TWDg4N2E3omW2Kxh6pqQH/pB/AHD9rk8Yjfb3g8gSeP0dO4YHlfOcd35/XmhnJDdpOALj4oKR5Wu+6O1WM9v3/+Yk9D8ci9hn2PhbyJ4WT031uU+5T8e3j8IxheYP9Mrnb+vw5PAF+ARicvalgM3Tx989XL4DtST/4AUEsDBBQAAAAIAAAAIQRtDawjmQIAAD8HAAAhAAAAc3JjL2NsaWVudC9jb21wb25lbnRzL0twaUNhcmQuY3NzlVXtjpswEPyfp7DuVCmV4gi4fHD0SfrrZPAC7jkY2SbJtbp379qGHISkUaPIcRZ7Zz0zXtbvraAF05z8WRCSs+K90qpreEZ0lbNlst2uyNcQraPN9x/9Qq5VS0shLeiM5LLTyzhpz+Gx0txF4/ZMjJKC38uWjpZTzbjoDO7atWcXbhnnoqkykmxCgAvTSvaRkVKCD7hfyoWGwgrVZKRQsjs07knF2oykYZvVrDEirPDzUukDoieGADOwQvwzNTXj6vQV9QWoYZsGyaw4+qg6gi6lOmWkFpwDwn0uFhcesywHzA+ez0I1FhqbkaenaT6WIy2d9fmswlIjN5NQ4lo/1aKqh3kN4c9LOM5YpCPTS0odNisKRFqR55c4TQpAXidV1a5qX9OFgZ4MPBj8XFKkuNdi4ALRiVOUbCIcvIARiha+65excsi7Qrlvixxvr4p5e6uB4TZfzkzTX52xovzAnD13pmUF0BzsCRzZhDApqoYKCwc0izs16GsAgbt9+hKzUCN+A7rI22G6zmpogvVHC+OeaB869eTvIq/FxZPI1+CvK/tOYDwApV3b+8Hz9LxJ83yfXovp6dsnKxKnexwSz3OcjNjrs6E44XRDvrJI4zS+mS/ZuoTJaz9cJQwsHJnsgmFHLGxQ+hkL+8DCBdd/vHVFA3Qwarz2tRyYrkRDvb9vcN81ws40QqvNQDcT0Nsm23k79ojhHvmmMYWULAc5k3t7X+5/Yr7OiDRdboWVMy7dNXqYbn5NSqXQ2z7ZmEvWWTXyYggGiOn+VqtKgzE0ZyHLIFDfTx+3+/hWf+4PM++DlzJzZa3CBuMb+Z2a8M0RpLi4Joq+/U9/u1fXuN2fBLe1s8fQ1K+uP5YLMxPG+Np6qJZ7D34u/gJQSwMEFAAAAAgAAAAhBIOyyxcOAgAAcwUAACEAAABzcmMvY2xpZW50L2NvbXBvbmVudHMvS3BpQ2FyZC50c3iNVEtu2zAQ3fsUAyIJpKKS3K386SKrop9F0q5jmqJsojQpkJTTQOE1epCue5qepCRlWRISO/bCHg7fe/Ol2a6SysAdxcRAqeQOkPI2mk0OVw18rtgd1TU3YA+QNM00VXtGqM7c7X1r9xyUevctVkVKtHb+Cf0VLgpaYi9U1oIYJoXX9rCogZ8VA5u7cM7IhzFjaCYARAptwCgqih8VLDwqDSdYLmA6GyM+OdthOvRHQP9+/0GQ+9+/Lp0R+JZjrcdoJ56EY5LUVeANPIV8FAONSsmNokEh5ITVhhpYwtQhwIl9xWab7piIIn+9x7ymkA2gMbyDD9Ppe/8VB07u63GWoqZWAqLgnBdsD8Sn+g3v6CIkRFznEGjzxOmiaQAlifdiQqgwKA8xiORSublhDVg82WXQOq328LCluKAKdUAH1RUWr2OZ6wBaNj6ON+0889jT1GbVc9vZXTX9COzqmJ7/tDd+khaa0ES81qGH4SK2132cUdx55op7u9AwiUGdoYzgTI38Ignm9N4oJjZRbMegWjADNzfnOuMhh854s+tMJ3RhihyvKT/IBNvpXETU9doww115gdsdL6WXUprxDpyEdtufrPGQ0FIGR/daztJLxjka4Y9r/cgKs81hddV0aHu9AtsPBSAbpDos8ez2ts9vlPT34HJ/Qv3zfLkM/Q48PwNCfR4n1/BoxrOJnfwHUEsDBBQAAAAIAAAAIQS53CKfkgEAALgDAAAhAAAAc3JjL2NsaWVudC9jb21wb25lbnRzL0twaUdyaWQuY3NznVLbbqMwEH3nK+YlUiLFkcOSFJGX/ooDA/EGX2SMNlGVf9+xMTRdtVq1L1iMfM6ci3dXK1nnZANvGUAjB9uLewVhcqJBOJlHRVOPrDb9qPRQgUOLwq/F6A1rpd+CklqJ2zovub1tYd+6zSbCha0gL+wt/FjRNFJ3FfBT9siyV4WNFLAmKPsjG3+pYF9wwm+ilI/C/qekmJaGNY8P5OI2k78cy59x5+/cydH+ODn6alURYvjWKlrwzJ8/8S8MjPVGhAQjlbGilp6q4ruXmGe8VwtH94Yr9uiNjhdDvheU3cUTcRAWmJei2x7jIJyskQ5rL42uYFK2dDg7/j0OXrZ3Eq49amKs6YukPQiY17Jeaoy7z6K+ds6MuqE0u7NY54fDFt4/fMfLGOzZuAYdc+RvpDjSixFaKjHpsWM/IOx3hwFQDMjIlBk9SN1KLT1+IoBiUFHEYj6xziXx1aeofsp3Rv1KzhPq+AVKTQUvu1KDCVUm1OsV760TCodkKGD4ih4Y5yt4ey61OFH9AId/52WYP7K/UEsDBBQAAAAIAAAAIQTyjaW/YgEAAHYDAAAhAAAAc3JjL2NsaWVudC9jb21wb25lbnRzL0twaUdyaWQudHN4pVJNa4QwEL37KwZPClWvZb+g9NBDoZTtsZSS6mjDxkSS7NJF8t+bRKO70p72Nnnz3pvHTGjbCalhj6TUUEvRQixdHa+jsdXDc0f3qI5MgxkpeV4olCdaoips922oZ43FHomsAttx3HsmDNiTpFVeKmXxiHKNsiYlOrFrvErRKegjgENH1WpO8f6xtiATpKK8WcGXEAwJX0cmivDHu1dYExe3PvJSU8GDZdJ7r7sgBuNtp2mpH0drSEbCAABI1EfJIfEPgE1FT1AyotQLaXEbW9OssSbO3RdZNhrEu1EC0D9ISc65W4nNwZA3+nsF92DSvCVdknzeAU1hu5umTJMOeN721Cwnlm7DocgydUCGWvCLkX9lDbSMUY5w9bIebQzFDXrW3KZvq4V+U1j5DKSpCSeYG6n7Dvb4izP9d6RpP737C8PubbVY/bx428tpZa5Shf9te55gLlNfZQ6JJ9CmNdEvUEsDBBQAAAAIAAAAIQT4iIAmzAMAAEEKAAAVAAAAc3JjL2NsaWVudC9pbmRleC5odG1spVZZb9s4EH7vr5gIRSEhjpT2MbFSBKm9KHaTXWyy6AKGUdASbbGmRC1F+cA2/32Hhy4fKND1i6nhHN98wxlynKmcQ8JJVcXeVSk4kazy7t4AjDNKUr3ApWKK07vJjia1YhsKv/7xGT6RKlsIItNxZLetapWubwqxvap3VysuFoRXd+PohNBpJ5KVCtS+pLGn6E5F38iGWKlBoX9RNL6YPXy6f7mfOYm/rItEMVGAH8C/TgiwIRIUrdQXIdcVxOfUAJTcD76tqaRVzRXa3UtJ9uFSitwv6BaeqfJn70fwYR4EtwMrSVUtC6fPKvPvWzcBvHvnPIacFiuVQRzH8KETz67nRvS+7/MVEqKSDHw6RNzGWiJ5dGDRrl8Dv4ePLcFvyQicebetExaSrVhBuME9xXQHuXe6LY1VSZNW2Sd69Rtb0xHkpJwWI1CZJmE1hK6BtKqYMRQ15wHqSrEFze8LVn8ipZC+10VHwP/UDJkCUoAxv+LaXkhgikqy4LhefKOJ8gZF0Xk9YB4aSl9u6MBAYonbF4jCa7Ly4Pt3bYKyL6xIEVT7/bsJgOkYlwbcbY9wGw1zL1mx0jGtf0OGse9iHELUOWglm5pmZva8zxeChyY7JeT8DPrGcuD+8LAMjvNs4MrFR/n1CbELjrs2TpgQzrvyHZx/bVIpWg6l24xhcfwLX285T9ppWGCD+0EQpqI4Ot76gJuuYNgVLacfLZkWhTtdIxMy3BBe48ljAdz0BEMkSNzl5VDUr14Ts21QYCf722qdbrqWt1xPHHtgzvClFTESqj0SlYU5K3y7IDv/qc4XVPrGj4MT6HN4PYLrYAR2O3y8//vr8/108vXz08vkl8mfR+7bmuu+evDR0UBliZX1td7alB//xhoRLi4vj+eNKcf6x+UwoFFxBGtdjObzHF+HnGsAg+2TnHceejMi7kbTz02jCzuN9FB27XW+H3/QcuZOadAPBmVH16hzf4RyOFigfw9AIopKcBrSoym5JNhrKWwZUml2b7wR4LFrgByN+J8BM6ze//Lb1bNZ9m8tXZytmcHhhNOcFkpXxi3DR6oykeJd1hF/sBVKmgt8n/TPBbUqmka3xO23rfjWBHVfYUkk/j2J1NB+LHUBHnDCpT0Xrw0tToSSLtMGI0lTB7NLuGE2iuZz9ySK7Otn+ECqZBJ7OWFFqKrdx3pXJov47eyv3VSSnG7xhn82evpWrMIVVVNeV9kLy/H+J3npB3PPvbFykdacevpN1oYZR81Tb7wQ6d5FTtkGWBp7Ugh8io0j/LbKVgeN8OV49+Y/UEsDBBQAAAAIAAAAIQSsj2AsgAAAALgAAAATAAAAc3JjL2NsaWVudC9tYWluLnRzeE2NQQoCMQxF9z1F7aqzsD3AqKDowoUIc4OhjTIwbUqMC29vAiLdff77eVlKQ2I7wZzYPgiLdaTZjaZH5/utp9uMJaZ1gdoNj639NiHOrQkwCeuLLSGy3f9FIYmDYZLWZ0zvIpbwBL6soPH0uWbv9MYNm2E0mgJBzUB+pz/iQdovUEsDBBQAAAAIAAAAIQRyKtY7nAYAAAwXAAAhAAAAc3JjL2NsaWVudC9zZXJ2aWNlcy9LcGlTZXJ2aWNlLnRzzVjNchw1EL77KcQQqN3U/tlmTWziBGMItRWwg+1QUK5kop3RrieZlQZJs5stZ4+cUwWcUlTBiQMnqOLA8/AC8Ai0fmZW8+OfEAe42DvqVnfr69YntcjThHGJIioJH+GAoLtJtMvoKBqj0xWEonALCckjOn4PvmI8JLE7EAWMut8iHcpIxsQdk5iPidxCNJ0MCTcjw6LKVynh88KceQIKXsBSKj30DHl4Otb/E8IDQiUeE0/rcULDz8qzAxYz7g6Aa8KxZFyr3nZFIaFsEtF6IXi9E5E4LAymNJLOwGJlpQ7DAyLSWNZgOMVxCmtz0FBrcAeuCOUKCtXAwa6Q6IOdw4/QNvK6OIm6lM26QmIpugDwyiilgYwYRScEh4SLRnMLHZCA8fCmMdOy5m7plXIiU071T4S8L9r3BeFH7Amh3hZqzCIashnCAmE6b3bGfvCkpRV3goAkELqHkySOAqwcdh8LRj0lX+hIsZjTAOXhjIgMTnZVdTQKxdQqlhJEe49DegW5aXAxYZplpzyGVT+6dqrWv7h2qg0tbou5SDCf+NrQ9rVTQgMWkvsHg102SRiF4mtoUXPxdqaqy3Rb8pQ8MsAr85wIMI9nOJIm3AY4bKHTDMqtJaZo0VzOC7HE+UQw0lFINLSChRd8CjKAOJRqB1Sg0Do6Zx0dSQut9pro2TPUOxO6nen4XOBaaKTq/l/GEbabr/0K0Nc/Fq8XUKMAbkFeBRPGj3UUD8rg34kZlg2QOzBbEjAm794b+Lv7e3cGHx9uLRn1+AH4OQZbZoMoXvAkkzhuw4aCwNuShXiuqz5nAe9IKaB9rYCOHAXDCt5fP3z7kx1Z8oJn9ZMY6ChE2i7CAWcCdl8cQ1oZLNVOy6ij3+tlA7oyvKf+6uZar7+66YeYP/GF3/N1oFDwE7AMfOcHWBBrxhaQB9n0A06wJKHP6P6ejvn9x3iKRcAj2Ohj0RmScUQpVNb+SIsbzZICUGIuysJ0zwQ75NB/xe+XRAAfn+s7V6n374itQ8up3pvrqzfWArPyhfrjZJQlhLZzhDKQs3TugxSpLVCQ2lz+8eLHP39/Xs3mDmzdKQECh6SxeAoZrdjPkrh2JTnE2qGmtEui78x4WMzEzYtSX8aW9NfJ+jnY6uJtR0KkeQkX0D1UcjRw5fleef7zmehqswg8wE0BiBI2XcFFBvDqxQBrS75jydeW/k8Yh+HGcK1Xi3FIYvDC5+2IBhFcjyol/KFVQIOSQo7yixdVlPfIDDEOl6R2wtkYClnA3csaqge6fyHQmQEfWFlSKOos5DIlAZ+nYrBHyawVUT8L4LLEUj/7VVNwo9fHYb82BSLGhkEiTC3LLOE//GTHEIgWordKFPL911Xs4TJqaGMWyZMIdgiYMDCXMN+8GPNLsEcRV+fKbsaLt3HQmMCx7cOaTWXbKh/hODdcvqQv94KrVUhahbBv4NWNTTuqbsIwaKArgw/HelvzbKo2b1tGk3IG4PYEt+BMAx0tNbIkPP+1nsehWAEHdMJSOJwlU9cRlRikQCzX/ztXSOQFmExaVEdlBrIuR+0BHAOGmPtharjrHBrSNl91E6wNN4Kh4aE8LSfcQFFODCdwiQ3bEFg5IQdagg6WkpyKvvmlmoZ7eUUiNgJS0lclY52E5UvRf7EhTCzm1AjdE6JmI1ym+MONTbKW2Ti3+CF1Elqw2ByyZebftVJzxFZo/7vfqlgbTU08KDOOBIGNEMkziP81HLAPM4/bWQz/5Mgt23jV4g/66731/BCGLqO2VzsEEzGBJqIBOEMX4TQUTl+WPzmY1iwm0IqkHJYiP1cPDtB4QJtixvUCnVH1wjBC1npHIYK2t+E9wIDStOVRsub0YaYPz6arrLVUG6S+TIenHFtcX276MhXaxgIRoJz6YBWd5aHqHkzAOwUNSz2janzPjjT/yijxDRt7afGfYnnS4RB32GhkbrpofaMHffd13X134a+dqoNJOJkevlRAy7WfGVUBUTcm11t9XOdB6fBTEVHgqUunrshpOY6mI4dL+mXtlBnvjIwok7dQD90u4KAC7iqZWb6CQQGAgGNqECyYvI56nc13NVRqg5jAtTpoOtPAqbZUdNwo2Go7E1QE7peOq6lN6KjKr2iKlS0UUWj4w74gui4c5iowtp2pv1yyzizC/zJjW1E2UKTmPEXqs8BmVqK/3HPGjquP5WuefSupfZmKY6Ay/dBYobbjB+67k3mrWW4nq96B942G8/7SmeCkUSTSpvuaZs2ouP4GUEsBAhQAFAAAAAgAAAAhBJ++MLdxAgAAHQYAABIAAAAAAAAAAAAAAAAAAAAAAHNyYy9jbGllbnQvYXBwLmNzc1BLAQIUABQAAAAIAAAAIQR70KgQigIAAEcGAAASAAAAAAAAAAAAAAAAAKECAABzcmMvY2xpZW50L2FwcC50c3hQSwECFAAUAAAACAAAACEEbQ2sI5kCAAA/BwAAIQAAAAAAAAAAAAAAAABbBQAAc3JjL2NsaWVudC9jb21wb25lbnRzL0twaUNhcmQuY3NzUEsBAhQAFAAAAAgAAAAhBIOyyxcOAgAAcwUAACEAAAAAAAAAAAAAAAAAMwgAAHNyYy9jbGllbnQvY29tcG9uZW50cy9LcGlDYXJkLnRzeFBLAQIUABQAAAAIAAAAIQS53CKfkgEAALgDAAAhAAAAAAAAAAAAAAAAAIAKAABzcmMvY2xpZW50L2NvbXBvbmVudHMvS3BpR3JpZC5jc3NQSwECFAAUAAAACAAAACEE8o2lv2IBAAB2AwAAIQAAAAAAAAAAAAAAAABRDAAAc3JjL2NsaWVudC9jb21wb25lbnRzL0twaUdyaWQudHN4UEsBAhQAFAAAAAgAAAAhBPiIgCbMAwAAQQoAABUAAAAAAAAAAAAAAAAA8g0AAHNyYy9jbGllbnQvaW5kZXguaHRtbFBLAQIUABQAAAAIAAAAIQSsj2AsgAAAALgAAAATAAAAAAAAAAAAAAAAAPERAABzcmMvY2xpZW50L21haW4udHN4UEsBAhQAFAAAAAgAAAAhBHIq1jucBgAADBcAACEAAAAAAAAAAAAAAAAAohIAAHNyYy9jbGllbnQvc2VydmljZXMvS3BpU2VydmljZS50c1BLBQYAAAAACQAJAI8CAAB9GQAAAAA=</data>
+  </sys_attachment_doc>
+  <sys_attachment action="delete_multiple" query="table_sys_id=cbff4ba763e94a5f845786459b67044f^sys_idNOT INe68b5b46cf13948f48684210722af6f9"/>
+  <sys_attachment_doc action="delete_multiple" query="sys_attachment.table_sys_id=cbff4ba763e94a5f845786459b67044f^sys_idNOT INe9c8d2019bf0dfffa3f60466d495294f"/>
+  <sn_glider_source_artifact_m2m action="delete_multiple" query="source_artifact=cbff4ba763e94a5f845786459b67044f^sys_idNOT INb6fbdb39350a4233bb225c86b49e095b,e05f9a23a9c4458b81637caba78399d8,57d61d68beae437a8f3b57c6e7363bb5"/>
+</record_update>
