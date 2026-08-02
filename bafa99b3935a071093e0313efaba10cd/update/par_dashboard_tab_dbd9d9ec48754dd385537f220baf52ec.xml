@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="par_dashboard_tab">
+  <par_dashboard_tab action="INSERT_OR_UPDATE">
+    <sys_id>dbd9d9ec48754dd385537f220baf52ec</sys_id>
+    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
+    <sys_update_name>par_dashboard_tab_dbd9d9ec48754dd385537f220baf52ec</sys_update_name>
+    <active>true</active>
+    <dashboard>b6e0dc12a81e41468d0d3eb5cc59221f</dashboard>
+    <name>Executive Analytics</name>
+    <order>3</order>
+  </par_dashboard_tab>
+</record_update>
