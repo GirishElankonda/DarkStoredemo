@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
-  <sys_user_role_contains action="INSERT_OR_UPDATE">
-    <sys_id>a1c0e7bb2aa244498f9a9f04adc198e5</sys_id>
-    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
-    <sys_update_name>sys_user_role_contains_a1c0e7bb2aa244498f9a9f04adc198e5</sys_update_name>
-    <contains name="canvas_admin">a1f3b0eee61e4d93a787faa62d7656f5</contains>
-    <role name="x_1920519_dark_s_0.dark_ops_admin">818a1a232c0f4f14abe8124539a58c98</role>
-  </sys_user_role_contains>
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="canvas_admin" name="canvas_admin">9706354bc713330072b211d4d8c260be</contains>
+        <role display_value="x_1920519_dark_s_0.dark_ops_admin" name="x_1920519_dark_s_0.dark_ops_admin">818a1a232c0f4f14abe8124539a58c98</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 10:46:43</sys_created_on>
+        <sys_id>a1c0e7bb2aa244498f9a9f04adc198e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>canvas_admin.x_1920519_dark_s_0.dark_ops_admin</sys_name>
+        <sys_package display_value="Dark Store Ops &amp;amp; Delivery Resolution" source="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dark Store Ops &amp;amp; Delivery Resolution">bafa99b3935a071093e0313efaba10cd</sys_scope>
+        <sys_update_name>sys_user_role_contains_a1c0e7bb2aa244498f9a9f04adc198e5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 10:46:43</sys_updated_on>
+    </sys_user_role_contains>
 </record_update>

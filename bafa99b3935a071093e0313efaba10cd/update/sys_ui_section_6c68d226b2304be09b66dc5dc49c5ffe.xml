@@ -1,98 +1,155 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-  <sys_ui_section caption="General" section_id="6c68d226b2304be09b66dc5dc49c5ffe" sys_domain="global" table="x_1920519_dark_s_0_delivery_zone" view="">
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.begin_split</element>
-      <position>0</position>
-      <sys_id>845786e1fd544fda8ee57223cafd23e9</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
-      <sys_user/>
-      <type>.begin_split</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>name</element>
-      <position>1</position>
-      <sys_id>e0309514f1394b53bba554527f7055a2</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>zone_code</element>
-      <position>2</position>
-      <sys_id>6b60517bb2114dd096642849244755b2</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>status</element>
-      <position>3</position>
-      <sys_id>8aa1d064041d477eb3e747fa7afdde11</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.split</element>
-      <position>4</position>
-      <sys_id>aa215ff997104e78901a19fc6bc65d19</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
-      <sys_user/>
-      <type>.split</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>dark_store_location</element>
-      <position>5</position>
-      <sys_id>48c57e4c539349cb9a519eb22cdac66b</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>max_delivery_radius</element>
-      <position>6</position>
-      <sys_id>52a14137769f4ae8998fa3029c053842</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.end_split</element>
-      <position>7</position>
-      <sys_id>0f527c1cc0934f47a9ca171631a8564f</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
-      <sys_user/>
-      <type>.end_split</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>coverage_area</element>
-      <position>8</position>
-      <sys_id>bb662a23ed1d429294648deab79fcbbc</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_section action="INSERT_OR_UPDATE">
-      <caption>General</caption>
-      <header>false</header>
-      <name>x_1920519_dark_s_0_delivery_zone</name>
-      <roles/>
-      <sys_domain>global</sys_domain>
-      <sys_id>6c68d226b2304be09b66dc5dc49c5ffe</sys_id>
-      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
-      <sys_user/>
-      <title>false</title>
-      <view_name/>
-      <view display_value="Default view" name="NULL">Default view</view>
+    <sys_ui_section caption="General" section_id="6c68d226b2304be09b66dc5dc49c5ffe" sys_domain="global" table="x_1920519_dark_s_0_delivery_zone" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>845786e1fd544fda8ee57223cafd23e9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>name</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>e0309514f1394b53bba554527f7055a2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>zone_code</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>6b60517bb2114dd096642849244755b2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>status</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>8aa1d064041d477eb3e747fa7afdde11</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>aa215ff997104e78901a19fc6bc65d19</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>dark_store_location</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>48c57e4c539349cb9a519eb22cdac66b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>max_delivery_radius</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>52a14137769f4ae8998fa3029c053842</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>0f527c1cc0934f47a9ca171631a8564f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>coverage_area</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>bb662a23ed1d429294648deab79fcbbc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_delivery_zone" sys_domain="global" view="Default view">6c68d226b2304be09b66dc5dc49c5ffe</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>General</caption>
+            <header>false</header>
+            <name>x_1920519_dark_s_0_delivery_zone</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-01 08:23:05</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6c68d226b2304be09b66dc5dc49c5ffe</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1920519_dark_s_0_delivery_zone</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Dark Store Ops &amp;amp; Delivery Resolution" source="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Dark Store Ops &amp;amp; Delivery Resolution">bafa99b3935a071093e0313efaba10cd</sys_scope>
+            <sys_update_name>sys_ui_section_6c68d226b2304be09b66dc5dc49c5ffe</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-01 08:23:05</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
     </sys_ui_section>
-  </sys_ui_section>
 </record_update>

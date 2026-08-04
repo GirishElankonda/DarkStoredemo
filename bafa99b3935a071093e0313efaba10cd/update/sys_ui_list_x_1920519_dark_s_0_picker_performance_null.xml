@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_1920519_dark_s_0_picker_performance" version="2" view="">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>accuracy_rate</element>
+            <list_id display_value="x_1920519_dark_s_0_picker_performance" element="NULL" name="x_1920519_dark_s_0_picker_performance" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">2388a89893660b1093e0313efaba10a4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 17:24:57</sys_created_on>
+            <sys_id>7388a89893660b1093e0313efaba10a9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 17:24:57</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>average_pick_time</element>
+            <list_id display_value="x_1920519_dark_s_0_picker_performance" element="NULL" name="x_1920519_dark_s_0_picker_performance" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">2388a89893660b1093e0313efaba10a4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 17:24:57</sys_created_on>
+            <sys_id>ff88a89893660b1093e0313efaba10a9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 17:24:57</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>dark_store_location</element>
+            <list_id display_value="x_1920519_dark_s_0_picker_performance" element="NULL" name="x_1920519_dark_s_0_picker_performance" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">2388a89893660b1093e0313efaba10a4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 17:24:57</sys_created_on>
+            <sys_id>7788a89893660b1093e0313efaba10aa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 17:24:57</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>errors_count</element>
+            <list_id display_value="x_1920519_dark_s_0_picker_performance" element="NULL" name="x_1920519_dark_s_0_picker_performance" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">2388a89893660b1093e0313efaba10a4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 17:24:57</sys_created_on>
+            <sys_id>fb88a89893660b1093e0313efaba10aa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 17:24:57</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>items_picked</element>
+            <list_id display_value="x_1920519_dark_s_0_picker_performance" element="NULL" name="x_1920519_dark_s_0_picker_performance" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">2388a89893660b1093e0313efaba10a4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 17:24:57</sys_created_on>
+            <sys_id>7388a89893660b1093e0313efaba10ab</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 17:24:57</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>notes</element>
+            <list_id display_value="x_1920519_dark_s_0_picker_performance" element="NULL" name="x_1920519_dark_s_0_picker_performance" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">2388a89893660b1093e0313efaba10a4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 17:24:57</sys_created_on>
+            <sys_id>f788a89893660b1093e0313efaba10ab</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 17:24:57</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>orders_picked</element>
+            <list_id display_value="x_1920519_dark_s_0_picker_performance" element="NULL" name="x_1920519_dark_s_0_picker_performance" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">2388a89893660b1093e0313efaba10a4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>6</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 17:24:57</sys_created_on>
+            <sys_id>7f88a89893660b1093e0313efaba10ab</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 17:24:57</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>performance_rating</element>
+            <list_id display_value="x_1920519_dark_s_0_picker_performance" element="NULL" name="x_1920519_dark_s_0_picker_performance" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">2388a89893660b1093e0313efaba10a4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>7</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 17:24:57</sys_created_on>
+            <sys_id>7b88e89893660b1093e0313efaba1028</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 17:24:57</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>picker</element>
+            <list_id display_value="x_1920519_dark_s_0_picker_performance" element="NULL" name="x_1920519_dark_s_0_picker_performance" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">2388a89893660b1093e0313efaba10a4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>8</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 17:24:57</sys_created_on>
+            <sys_id>ff88e89893660b1093e0313efaba1028</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 17:24:57</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>shift_date</element>
+            <list_id display_value="x_1920519_dark_s_0_picker_performance" element="NULL" name="x_1920519_dark_s_0_picker_performance" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">2388a89893660b1093e0313efaba10a4</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>9</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 17:24:57</sys_created_on>
+            <sys_id>7788e89893660b1093e0313efaba1029</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 17:24:57</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_1920519_dark_s_0_picker_performance</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 17:24:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2388a89893660b1093e0313efaba10a4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1920519_dark_s_0_picker_performance</sys_name>
+            <sys_package display_value="Dark Store Ops &amp;amp; Delivery Resolution" source="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Dark Store Ops &amp;amp; Delivery Resolution">bafa99b3935a071093e0313efaba10cd</sys_scope>
+            <sys_update_name>sys_ui_list_x_1920519_dark_s_0_picker_performance_null</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 17:24:56</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

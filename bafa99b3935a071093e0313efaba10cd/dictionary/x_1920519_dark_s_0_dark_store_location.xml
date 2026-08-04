@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="e26dc757d77043eb8048df435d18c56e" label="Dark Store Location" name="x_1920519_dark_s_0_dark_store_location" type="collection">
+        <element label="Zip/Postal Code" max_length="20" name="zip_code" type="string"/>
+        <element display="true" label="Store Name" mandatory="true" max_length="100" name="name" type="string"/>
+        <element label="Address" max_length="255" name="address" type="string"/>
+        <element label="Store Code" mandatory="true" max_length="20" name="store_code" type="string"/>
+        <element label="State/Province" max_length="100" name="state" type="string"/>
+        <element default="0" label="Order Capacity" max_length="40" name="capacity" type="integer"/>
+        <element label="City" max_length="100" name="city" type="string"/>
+        <element label="Store Manager" max_length="32" name="store_manager" reference="sys_user" type="reference"/>
+        <element choice="1" default="active" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Inactive" sequence="1" value="inactive"/>
+                <element inactive_on_update="false" label="Under Maintenance" sequence="2" value="under_maintenance"/>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="store_manager"/>
+        </index>
+    </element>
+</database>

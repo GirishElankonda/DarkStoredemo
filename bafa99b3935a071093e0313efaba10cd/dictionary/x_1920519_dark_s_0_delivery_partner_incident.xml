@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="a7be16cd876f40168b05613c24b6bc88" label="Delivery Partner Incidents" name="x_1920519_dark_s_0_delivery_partner_incident" type="collection">
+        <element label="Related Dark Store" max_length="32" name="related_dark_store" reference="x_1920519_dark_s_0_dark_store_locations" type="reference"/>
+        <element choice="1" default="new" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Resolved" sequence="2" value="resolved"/>
+                <element inactive_on_update="false" label="New" sequence="0" value="new"/>
+                <element inactive_on_update="false" label="Closed" sequence="3" value="closed"/>
+                <element inactive_on_update="false" label="In Progress" sequence="1" value="in_progress"/>
+            </choice>
+        </element>
+        <element choice="1" label="Issue Type" max_length="40" name="issue_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="App Glitch" sequence="2" value="app_glitch"/>
+                <element inactive_on_update="false" label="Vehicle Breakdown" sequence="0" value="vehicle_breakdown"/>
+                <element inactive_on_update="false" label="Delivery Delay" sequence="3" value="delivery_delay"/>
+                <element inactive_on_update="false" label="Accident" sequence="1" value="accident"/>
+            </choice>
+        </element>
+        <element label="Partner ID" mandatory="true" max_length="40" name="partner_id" type="string"/>
+        <index name="index">
+            <element name="related_dark_store"/>
+        </index>
+    </element>
+</database>

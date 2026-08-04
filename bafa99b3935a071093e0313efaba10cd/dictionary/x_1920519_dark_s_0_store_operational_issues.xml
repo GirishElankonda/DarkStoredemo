@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3fd066bfba364d78b7267a3bb902e9c9" label="Store Operational Issues" name="x_1920519_dark_s_0_store_operational_issues" type="collection">
+        <element label="Description" max_length="4000" name="description" type="string"/>
+        <element label="Related Dark Store" max_length="32" name="related_dark_store" reference="x_1920519_dark_s_0_dark_store_locations" type="reference"/>
+        <element choice="1" label="Issue Category" max_length="40" name="issue_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Inventory" sequence="0" value="inventory"/>
+                <element inactive_on_update="false" label="Picker Performance" sequence="2" value="picker_performance"/>
+                <element inactive_on_update="false" label="Equipment" sequence="1" value="equipment"/>
+            </choice>
+        </element>
+        <element choice="1" default="open" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Open" sequence="0" value="open"/>
+                <element inactive_on_update="false" label="Pending" sequence="2" value="pending"/>
+                <element inactive_on_update="false" label="Closed" sequence="3" value="closed"/>
+                <element inactive_on_update="false" label="Work in Progress" sequence="1" value="work_in_progress"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="related_dark_store"/>
+        </index>
+    </element>
+</database>

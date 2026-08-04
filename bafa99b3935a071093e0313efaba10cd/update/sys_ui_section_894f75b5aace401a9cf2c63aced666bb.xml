@@ -1,98 +1,155 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-  <sys_ui_section caption="General" section_id="894f75b5aace401a9cf2c63aced666bb" sys_domain="global" table="x_1920519_dark_s_0_order_complaint_case" view="">
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.begin_split</element>
-      <position>0</position>
-      <sys_id>524a23a5af3840bf8d7d062b3d1a4225</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
-      <sys_user/>
-      <type>.begin_split</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>order_number</element>
-      <position>1</position>
-      <sys_id>f892596cd08f473182ae16b1ff69087b</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>complaint_type</element>
-      <position>2</position>
-      <sys_id>1e283212aa2e42a59e9eb01bbc6b59ad</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>customer_impact</element>
-      <position>3</position>
-      <sys_id>8f1ffa55e6ef453b943a1dde394f4eb1</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.split</element>
-      <position>4</position>
-      <sys_id>d439208164c043a78bf9816fb0d54bac</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
-      <sys_user/>
-      <type>.split</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>dark_store_location</element>
-      <position>5</position>
-      <sys_id>0a9eb8609ca14eada29f32c586b72a7d</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>delivery_zone</element>
-      <position>6</position>
-      <sys_id>502e1ced3a074487a2f281e78108702c</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.end_split</element>
-      <position>7</position>
-      <sys_id>3e971d9c68cf4fe5874058ca3bb03a14</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
-      <sys_user/>
-      <type>.end_split</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>resolution_notes</element>
-      <position>8</position>
-      <sys_id>b9f694c207614b4991b228f7ec0241aa</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_section action="INSERT_OR_UPDATE">
-      <caption>General</caption>
-      <header>false</header>
-      <name>x_1920519_dark_s_0_order_complaint_case</name>
-      <roles/>
-      <sys_domain>global</sys_domain>
-      <sys_id>894f75b5aace401a9cf2c63aced666bb</sys_id>
-      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
-      <sys_user/>
-      <title>false</title>
-      <view_name/>
-      <view display_value="Default view" name="NULL">Default view</view>
+    <sys_ui_section caption="General" section_id="894f75b5aace401a9cf2c63aced666bb" sys_domain="global" table="x_1920519_dark_s_0_order_complaint_case" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>524a23a5af3840bf8d7d062b3d1a4225</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>order_number</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>f892596cd08f473182ae16b1ff69087b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>complaint_type</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>1e283212aa2e42a59e9eb01bbc6b59ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>customer_impact</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>8f1ffa55e6ef453b943a1dde394f4eb1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>d439208164c043a78bf9816fb0d54bac</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>dark_store_location</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>0a9eb8609ca14eada29f32c586b72a7d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>delivery_zone</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>502e1ced3a074487a2f281e78108702c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>3e971d9c68cf4fe5874058ca3bb03a14</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>resolution_notes</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>b9f694c207614b4991b228f7ec0241aa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_order_complaint_case" sys_domain="global" view="Default view">894f75b5aace401a9cf2c63aced666bb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>General</caption>
+            <header>false</header>
+            <name>x_1920519_dark_s_0_order_complaint_case</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-01 08:23:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>894f75b5aace401a9cf2c63aced666bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1920519_dark_s_0_order_complaint_case</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Dark Store Ops &amp;amp; Delivery Resolution" source="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Dark Store Ops &amp;amp; Delivery Resolution">bafa99b3935a071093e0313efaba10cd</sys_scope>
+            <sys_update_name>sys_ui_section_894f75b5aace401a9cf2c63aced666bb</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-01 08:23:06</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
     </sys_ui_section>
-  </sys_ui_section>
 </record_update>

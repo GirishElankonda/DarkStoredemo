@@ -1,20 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
-  <sys_ux_app_route action="INSERT_OR_UPDATE">
-    <sys_id>3ecc34f6505c437d8d9ef9b3e8f7f46e</sys_id>
-    <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
-    <sys_update_name>sys_ux_app_route_3ecc34f6505c437d8d9ef9b3e8f7f46e</sys_update_name>
-    <app_config>631c9be9bfc7465fb74badbcbb8729a7</app_config>
-    <description/>
-    <extension_point/>
-    <fields/>
-    <icon/>
-    <interoperable>false</interoperable>
-    <name>List Page</name>
-    <optional_parameters>listId</optional_parameters>
-    <order>0</order>
-    <parent_macroponent>c276387cc331101080d6d3658940ddd2</parent_macroponent>
-    <parent_macroponent_composition_element_id/>
-    <route_type>list</route_type>
-    <screen_type>4d26d83a9eea488da1e75a43e2692d56</screen_type>
-  </sys_ux_app_route>
+    <sys_ux_app_route action="INSERT_OR_UPDATE">
+        <app_config display_value="Dark Ops Command Center">631c9be9bfc7465fb74badbcbb8729a7</app_config>
+        <description/>
+        <extension_point/>
+        <fields/>
+        <icon/>
+        <interoperable>false</interoperable>
+        <name>List Page</name>
+        <optional_parameters>listId</optional_parameters>
+        <order>0</order>
+        <parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>list</route_type>
+        <screen_type display_value="List Page">4d26d83a9eea488da1e75a43e2692d56</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 10:46:43</sys_created_on>
+        <sys_id>3ecc34f6505c437d8d9ef9b3e8f7f46e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>List Page</sys_name>
+        <sys_package display_value="Dark Store Ops &amp;amp; Delivery Resolution" source="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dark Store Ops &amp;amp; Delivery Resolution">bafa99b3935a071093e0313efaba10cd</sys_scope>
+        <sys_update_name>sys_ux_app_route_3ecc34f6505c437d8d9ef9b3e8f7f46e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 10:46:43</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=3ecc34f6505c437d8d9ef9b3e8f7f46e"/>
 </record_update>

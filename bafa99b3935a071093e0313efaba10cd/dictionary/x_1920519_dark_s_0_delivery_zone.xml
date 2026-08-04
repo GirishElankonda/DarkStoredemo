@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1bacb6bcd0214c68b2193a63cbe19fce" label="Delivery Zone" name="x_1920519_dark_s_0_delivery_zone" type="collection">
+        <element choice="1" default="active" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="Suspended" sequence="2" value="suspended"/>
+                <element inactive_on_update="false" label="Inactive" sequence="1" value="inactive"/>
+            </choice>
+        </element>
+        <element label="Coverage Area" max_length="500" name="coverage_area" type="string"/>
+        <element display="true" label="Zone Name" mandatory="true" max_length="100" name="name" type="string"/>
+        <element label="Zone Code" mandatory="true" max_length="20" name="zone_code" type="string"/>
+        <element label="Dark Store Location" max_length="32" name="dark_store_location" reference="x_1920519_dark_s_0_dark_store_location" type="reference"/>
+        <element label="Max Delivery Radius (km)" max_length="10" name="max_delivery_radius" type="string"/>
+        <index name="index">
+            <element name="dark_store_location"/>
+        </index>
+    </element>
+</database>

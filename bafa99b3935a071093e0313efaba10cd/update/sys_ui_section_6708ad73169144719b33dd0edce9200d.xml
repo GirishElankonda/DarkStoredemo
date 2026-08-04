@@ -1,98 +1,155 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-  <sys_ui_section caption="Store Operational Issue Details" section_id="6708ad73169144719b33dd0edce9200d" sys_domain="global" table="x_1920519_dark_s_0_store_operational_issue" view="">
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.begin_split</element>
-      <position>0</position>
-      <sys_id>386408043e144cc3ab97241a64195474</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
-      <sys_user/>
-      <type>.begin_split</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>dark_store_location</element>
-      <position>1</position>
-      <sys_id>a8651dac29df4bddb0ee2a73cca0c8a3</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>issue_category</element>
-      <position>2</position>
-      <sys_id>16d2d736942d4e85909f8e83deaac304</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>severity</element>
-      <position>3</position>
-      <sys_id>5ff562e4433c4cf3a55e67506f69928a</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>affected_area</element>
-      <position>4</position>
-      <sys_id>62ca5e06fb6f4fa4b2c8199d32c87ec2</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.split</element>
-      <position>5</position>
-      <sys_id>a763951fae274b499e4babad07d9cdc9</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
-      <sys_user/>
-      <type>.split</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>equipment_type</element>
-      <position>6</position>
-      <sys_id>242381e3b83341b59728735574e0b6c6</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.end_split</element>
-      <position>7</position>
-      <sys_id>7670d1f607dd4c59a630c500ee00d531</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
-      <sys_user/>
-      <type>.end_split</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>resolution_details</element>
-      <position>8</position>
-      <sys_id>3d3f2976c9284ffaa10cfd61e586f248</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
-      <sys_user/>
-      <type/>
-    </sys_ui_element>
-    <sys_ui_section action="INSERT_OR_UPDATE">
-      <caption>Store Operational Issue Details</caption>
-      <header>false</header>
-      <name>x_1920519_dark_s_0_store_operational_issue</name>
-      <roles/>
-      <sys_domain>global</sys_domain>
-      <sys_id>6708ad73169144719b33dd0edce9200d</sys_id>
-      <sys_scope display_value="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_scope>
-      <sys_user/>
-      <title>false</title>
-      <view_name/>
-      <view display_value="Default view" name="NULL">Default view</view>
+    <sys_ui_section caption="Store Operational Issue Details" section_id="6708ad73169144719b33dd0edce9200d" sys_domain="global" table="x_1920519_dark_s_0_store_operational_issue" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:34</sys_created_on>
+            <sys_id>386408043e144cc3ab97241a64195474</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:34</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>dark_store_location</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:34</sys_created_on>
+            <sys_id>a8651dac29df4bddb0ee2a73cca0c8a3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>issue_category</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:34</sys_created_on>
+            <sys_id>16d2d736942d4e85909f8e83deaac304</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>severity</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:34</sys_created_on>
+            <sys_id>5ff562e4433c4cf3a55e67506f69928a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>affected_area</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:34</sys_created_on>
+            <sys_id>62ca5e06fb6f4fa4b2c8199d32c87ec2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:34</sys_created_on>
+            <sys_id>a763951fae274b499e4babad07d9cdc9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:34</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>equipment_type</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:34</sys_created_on>
+            <sys_id>242381e3b83341b59728735574e0b6c6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>7670d1f607dd4c59a630c500ee00d531</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>resolution_details</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>3d3f2976c9284ffaa10cfd61e586f248</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Store Operational Issue Details" display_value="Store Operational Issue Details" name="x_1920519_dark_s_0_store_operational_issue" sys_domain="global" view="Default view">6708ad73169144719b33dd0edce9200d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Store Operational Issue Details</caption>
+            <header>false</header>
+            <name>x_1920519_dark_s_0_store_operational_issue</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-01 09:13:37</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6708ad73169144719b33dd0edce9200d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1920519_dark_s_0_store_operational_issue</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Dark Store Ops &amp;amp; Delivery Resolution" source="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Dark Store Ops &amp;amp; Delivery Resolution">bafa99b3935a071093e0313efaba10cd</sys_scope>
+            <sys_update_name>sys_ui_section_6708ad73169144719b33dd0edce9200d</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-01 09:13:37</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
     </sys_ui_section>
-  </sys_ui_section>
 </record_update>
