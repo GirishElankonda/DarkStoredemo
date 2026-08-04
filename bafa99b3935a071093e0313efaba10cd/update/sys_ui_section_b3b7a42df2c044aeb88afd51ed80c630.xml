@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="General" section_id="b3b7a42df2c044aeb88afd51ed80c630" sys_domain="global" table="x_1920519_dark_s_0_dark_store_locations" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>2d714ed0553d46b68fae7036ad25c485</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_locations" sys_domain="global" view="Default view">b3b7a42df2c044aeb88afd51ed80c630</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>store_id</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>867fd259411f49fda2edfdeb461e21d1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_locations" sys_domain="global" view="Default view">b3b7a42df2c044aeb88afd51ed80c630</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>city</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>d05e4cddd1e64657aadff4f3195cba6b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_locations" sys_domain="global" view="Default view">b3b7a42df2c044aeb88afd51ed80c630</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>174f17dae44149bdb4ffbb99d6c77d4f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_locations" sys_domain="global" view="Default view">b3b7a42df2c044aeb88afd51ed80c630</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>zone</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>1a92074fdb744f699be99eed463322dd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_locations" sys_domain="global" view="Default view">b3b7a42df2c044aeb88afd51ed80c630</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>manager_name</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>26ba90f347a9414ca30acb5cbd3e538b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_locations" sys_domain="global" view="Default view">b3b7a42df2c044aeb88afd51ed80c630</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-02 15:36:35</sys_created_on>
+            <sys_id>8a7f012f743e4db98fb6861e26ba33ae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="General" display_value="General" name="x_1920519_dark_s_0_dark_store_locations" sys_domain="global" view="Default view">b3b7a42df2c044aeb88afd51ed80c630</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-02 15:36:35</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>General</caption>
+            <header>false</header>
+            <name>x_1920519_dark_s_0_dark_store_locations</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-01 09:31:37</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b3b7a42df2c044aeb88afd51ed80c630</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1920519_dark_s_0_dark_store_locations</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Dark Store Ops &amp;amp; Delivery Resolution" source="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Dark Store Ops &amp;amp; Delivery Resolution">bafa99b3935a071093e0313efaba10cd</sys_scope>
+            <sys_update_name>sys_ui_section_b3b7a42df2c044aeb88afd51ed80c630</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-01 09:31:37</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

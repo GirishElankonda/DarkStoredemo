@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_visibility">
+    <par_dashboard_visibility action="INSERT_OR_UPDATE">
+        <dashboard display_value="Executive Dashboard">da678a2615b146a6931aa282637bcea2</dashboard>
+        <experience display_value="Dark Ops Command Center">bdf75b731bbc4644b8ab65e7db9c643d</experience>
+        <sys_class_name>par_dashboard_visibility</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 18:42:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4231f272ae264d5ebfd35fb1eb59cfc5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Dark Store Ops &amp;amp; Delivery Resolution" source="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dark Store Ops &amp;amp; Delivery Resolution">bafa99b3935a071093e0313efaba10cd</sys_scope>
+        <sys_update_name>par_dashboard_visibility_4231f272ae264d5ebfd35fb1eb59cfc5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 18:42:49</sys_updated_on>
+    </par_dashboard_visibility>
+</record_update>

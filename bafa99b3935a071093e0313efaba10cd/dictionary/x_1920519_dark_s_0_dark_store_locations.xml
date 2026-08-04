@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="888893d091ff48ebbfae6f5c727dbe70" label="Dark Store Locations" name="x_1920519_dark_s_0_dark_store_locations" type="collection">
+        <element label="City" max_length="100" name="city" type="string"/>
+        <element choice="1" label="Zone" max_length="40" name="zone" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="East" sequence="2" value="east"/>
+                <element inactive_on_update="false" label="Central" sequence="4" value="central"/>
+                <element inactive_on_update="false" label="West" sequence="3" value="west"/>
+                <element inactive_on_update="false" label="North" sequence="0" value="north"/>
+                <element inactive_on_update="false" label="South" sequence="1" value="south"/>
+            </choice>
+        </element>
+        <element label="Manager Name" max_length="32" name="manager_name" reference="sys_user" type="reference"/>
+        <element display="true" label="Store ID" mandatory="true" max_length="40" name="store_id" type="string"/>
+        <index name="index">
+            <element name="manager_name"/>
+        </index>
+    </element>
+</database>

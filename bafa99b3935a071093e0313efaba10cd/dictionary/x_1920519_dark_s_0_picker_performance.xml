@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b35fbbfb96904f549fd94ad4ea6ebd8b" label="Picker Performance" name="x_1920519_dark_s_0_picker_performance" type="collection">
+        <element label="Dark Store Location" mandatory="true" max_length="32" name="dark_store_location" reference="x_1920519_dark_s_0_dark_store_location" type="reference"/>
+        <element label="Shift Date" mandatory="true" max_length="40" name="shift_date" type="glide_date"/>
+        <element default="0" label="Orders Picked" max_length="40" name="orders_picked" type="integer"/>
+        <element display="true" label="Picker" mandatory="true" max_length="32" name="picker" reference="sys_user" type="reference"/>
+        <element default="0" label="Errors Count" max_length="40" name="errors_count" type="integer"/>
+        <element label="Accuracy Rate (%)" max_length="20" name="accuracy_rate" type="decimal"/>
+        <element choice="1" label="Performance Rating" max_length="40" name="performance_rating" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Needs Improvement" sequence="4" value="needs_improvement"/>
+                <element inactive_on_update="false" label="Good" sequence="1" value="good"/>
+                <element inactive_on_update="false" label="Below Average" sequence="3" value="below_average"/>
+                <element inactive_on_update="false" label="Excellent" sequence="0" value="excellent"/>
+                <element inactive_on_update="false" label="Average" sequence="2" value="average"/>
+            </choice>
+        </element>
+        <element label="Average Pick Time" max_length="20" name="average_pick_time" type="glide_duration"/>
+        <element label="Notes" max_length="4000" name="notes" type="string"/>
+        <element default="0" label="Items Picked" max_length="40" name="items_picked" type="integer"/>
+        <index name="index">
+            <element name="dark_store_location"/>
+        </index>
+        <index name="index2">
+            <element name="picker"/>
+        </index>
+    </element>
+</database>

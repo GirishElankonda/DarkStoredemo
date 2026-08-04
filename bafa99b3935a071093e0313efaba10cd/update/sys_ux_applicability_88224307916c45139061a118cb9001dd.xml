@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_applicability">
+    <sys_ux_applicability action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <api_name>x_1920519_dark_s_0.Dark Ops Command Center Admins</api_name>
+        <description/>
+        <name>Dark Ops Command Center Admins</name>
+        <role_names/>
+        <roles name="x_1920519_dark_s_0.dark_ops_admin">818a1a232c0f4f14abe8124539a58c98</roles>
+        <sys_class_name>sys_ux_applicability</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 18:34:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>88224307916c45139061a118cb9001dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Dark Ops Command Center Admins</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Dark Store Ops &amp;amp; Delivery Resolution" source="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dark Store Ops &amp;amp; Delivery Resolution">bafa99b3935a071093e0313efaba10cd</sys_scope>
+        <sys_update_name>sys_ux_applicability_88224307916c45139061a118cb9001dd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 18:34:03</sys_updated_on>
+    </sys_ux_applicability>
+</record_update>

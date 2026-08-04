@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller = function($scope) {
+    var c = this;
+
+    c.loading = false;
+
+    c.refresh = function() {
+        c.loading = true;
+        c.server.get({ action: 'refresh' }).then(function(r) {
+            c.data = r.data;
+            c.loading = false;
+        }, function() {
+            c.loading = false;
+        });
+    };
+
+    c.getStateClass = function(state) {
+        if (!state) return 'label-default';
+        var s = state.toLowerCase();
+        if (s === 'new') return 'label-info';
+        if (s === 'in progress' || s === 'work in progress') return 'label-warning';
+        if (s === 'resolved' || s === 'closed complete') return 'label-success';
+        if (s === 'closed' || s === 'cancelled') return 'label-default';
+        return 'label-default';
+    };
+
+    // Listen for new issue creation from the form widget
+    $scope.$on('sp.issue.created', function() {
+        c.refresh();
+    });
+};
+]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.sp-card-body-flush {
+    padding: 0;
+    flex: 1 1 auto;
+    overflow: hidden;
+}
+.sp-th {
+    font-size: 12px;
+    font-weight: 600;
+    color: $text-muted;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 12px 16px;
+    border-bottom: 2px solid $border-tertiary;
+    background: $background-secondary;
+}
+.sp-td {
+    font-size: $font-size-small;
+    padding: 12px 16px;
+    color: $text-color;
+    border-bottom: 1px solid $border-tertiary;
+    vertical-align: middle;
+}
+.sp-empty-state {
+    padding: 64px 24px;
+}
+.sp-empty-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+    display: block;
+    opacity: 0.35;
+    color: $text-muted;
+}
+.sp-empty-title {
+    font-size: $font-size-large;
+    font-weight: 600;
+    color: $text-color;
+    margin-bottom: 8px;
+}
+.sp-loader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+    color: $text-muted;
+}
+.sp-spinner {
+    width: 36px;
+    height: 36px;
+    border: 3px solid $border-tertiary;
+    border-top-color: $brand-primary;
+    border-radius: 50%;
+    animation: sp-spin 0.7s linear infinite;
+    margin-bottom: 12px;
+}
+@keyframes sp-spin {
+    to { transform: rotate(360deg); }
+}
+.sp-spin {
+    animation: sp-spin 0.8s linear infinite;
+}
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>dark_store_dp_my_issues</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+}]]></link>
+        <name>Dark Store - My Issues List</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+    data.issues = [];
+    data.message = '';
+
+    try {
+        // Handle refresh action
+        if (input && input.action === 'refresh') {
+            // Fall through to initial load
+        }
+
+        var gr = new GlideRecord('x_1920519_dark_s_0_order_complaint_case');
+        gr.addQuery('caller_id', gs.getUserID());
+        gr.orderByDesc('sys_created_on');
+        gr.setLimit(50);
+        gr.query();
+        while (gr.next()) {
+            data.issues.push({
+                sys_id: gr.getUniqueValue(),
+                number: gr.getValue('number') + '',
+                complaint_type: gr.getDisplayValue('complaint_type') + '',
+                short_description: gr.getValue('short_description') + '',
+                state: gr.getDisplayValue('state') + '',
+                opened_at: gr.getDisplayValue('opened_at') + ''
+            });
+        }
+    } catch (e) {
+        gs.error('Dark Store My Issues Widget error: ' + e.message);
+        data.message = 'An error occurred loading your issues.';
+    }
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:35:26</sys_created_on>
+        <sys_id>58ac6416251a46dfb87459eefb2b793b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Dark Store - My Issues List</sys_name>
+        <sys_package display_value="Dark Store Ops &amp;amp; Delivery Resolution" source="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dark Store Ops &amp;amp; Delivery Resolution">bafa99b3935a071093e0313efaba10cd</sys_scope>
+        <sys_update_name>sp_widget_58ac6416251a46dfb87459eefb2b793b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:35:26</sys_updated_on>
+        <template><![CDATA[<div class="panel panel-default">
+    <div class="panel-heading">
+        <h3 class="panel-title pull-left">
+            <span class="glyphicon glyphicon-list-alt"></span>
+            My Reported Issues
+        </h3>
+        <div class="pull-right">
+            <button type="button" class="btn btn-sm btn-default" ng-click="c.refresh()" ng-disabled="c.loading">
+                <span class="glyphicon glyphicon-refresh" ng-class="{'sp-spin': c.loading}"></span>
+            </button>
+        </div>
+        <div class="clearfix"></div>
+    </div>
+    <div class="panel-body sp-card-body-flush" ng-if="c.data.issues.length > 0">
+        <table class="table table-striped table-hover">
+            <thead>
+                <tr>
+                    <th class="sp-th">Number</th>
+                    <th class="sp-th">Type</th>
+                    <th class="sp-th">Short Description</th>
+                    <th class="sp-th">State</th>
+                    <th class="sp-th">Opened</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr ng-repeat="issue in c.data.issues track by issue.sys_id">
+                    <td class="sp-td"><strong>{{issue.number}}</strong></td>
+                    <td class="sp-td">{{issue.complaint_type}}</td>
+                    <td class="sp-td">{{issue.short_description}}</td>
+                    <td class="sp-td">
+                        <span class="label" ng-class="c.getStateClass(issue.state)">{{issue.state}}</span>
+                    </td>
+                    <td class="sp-td"><span class="text-muted">{{issue.opened_at}}</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="panel-body" ng-if="c.data.issues.length === 0 && !c.loading">
+        <div class="text-center sp-empty-state">
+            <span class="glyphicon glyphicon-inbox sp-empty-icon"></span>
+            <h4 class="sp-empty-title">No issues reported yet</h4>
+            <p class="text-muted">Use the form above to report an operational issue.</p>
+        </div>
+    </div>
+    <div class="panel-body" ng-if="c.loading">
+        <div class="sp-loader">
+            <div class="sp-spinner"></div>
+            <p class="text-muted">Loading...</p>
+        </div>
+    </div>
+</div>
+]]></template>
+    </sp_widget>
+</record_update>

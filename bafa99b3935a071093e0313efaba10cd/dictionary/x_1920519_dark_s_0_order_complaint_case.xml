@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="9a974c6f4cdb4b9b8e8331b1fb873963" extends="task" label="Order Complaint Case" name="x_1920519_dark_s_0_order_complaint_case" type="collection">
+        <element label="Resolution Notes" max_length="4000" name="resolution_notes" type="string"/>
+        <element label="Order Number" mandatory="true" max_length="40" name="order_number" type="string"/>
+        <element label="Delivery Zone" max_length="32" name="delivery_zone" reference="x_1920519_dark_s_0_delivery_zone" type="reference"/>
+        <element choice="1" label="Customer Impact" max_length="40" name="customer_impact" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+                <element inactive_on_update="false" label="Low" sequence="0" value="low"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+                <element inactive_on_update="false" label="Critical" sequence="3" value="critical"/>
+            </choice>
+        </element>
+        <element label="Dark Store Location" mandatory="true" max_length="32" name="dark_store_location" reference="x_1920519_dark_s_0_dark_store_location" type="reference"/>
+        <element choice="1" label="Complaint Type" mandatory="true" max_length="40" name="complaint_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Damaged Items" sequence="2" value="damaged_items"/>
+                <element inactive_on_update="false" label="Wrong Items" sequence="1" value="wrong_items"/>
+                <element inactive_on_update="false" label="Late Delivery" sequence="0" value="late_delivery"/>
+                <element inactive_on_update="false" label="Billing Error" sequence="5" value="billing_error"/>
+                <element inactive_on_update="false" label="Other" sequence="6" value="other"/>
+                <element inactive_on_update="false" label="Missing Items" sequence="3" value="missing_items"/>
+                <element inactive_on_update="false" label="Quality Issue" sequence="4" value="quality_issue"/>
+            </choice>
+        </element>
+    </element>
+</database>

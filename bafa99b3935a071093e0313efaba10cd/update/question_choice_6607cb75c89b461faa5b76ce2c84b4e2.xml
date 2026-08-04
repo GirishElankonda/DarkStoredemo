@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>5</order>
+        <published_ref/>
+        <question display_value="Complaint Type">4b59b09f3008492dbe0ae50360ce0281</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:35:23</sys_created_on>
+        <sys_id>6607cb75c89b461faa5b76ce2c84b4e2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Quality Issue</sys_name>
+        <sys_package display_value="Dark Store Ops &amp;amp; Delivery Resolution" source="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dark Store Ops &amp;amp; Delivery Resolution">bafa99b3935a071093e0313efaba10cd</sys_scope>
+        <sys_update_name>question_choice_6607cb75c89b461faa5b76ce2c84b4e2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:35:23</sys_updated_on>
+        <text>Quality Issue</text>
+        <value>quality_issue</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=6607cb75c89b461faa5b76ce2c84b4e2"/>
+</record_update>

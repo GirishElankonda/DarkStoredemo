@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b19e70414cac49be9058d9e9a1a5845e" label="Inventory Discrepancy" name="x_1920519_dark_s_0_inventory_discrepancy" type="collection">
+        <element label="Actual Quantity" mandatory="true" max_length="40" name="actual_quantity" type="integer"/>
+        <element choice="1" label="Discrepancy Type" mandatory="true" max_length="40" name="discrepancy_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Damaged" sequence="2" value="damage"/>
+                <element inactive_on_update="false" label="Shortage" sequence="1" value="shortage"/>
+                <element inactive_on_update="false" label="Overstock" sequence="0" value="overstock"/>
+                <element inactive_on_update="false" label="Expired" sequence="3" value="expiry"/>
+                <element inactive_on_update="false" label="Misplaced" sequence="4" value="misplaced"/>
+            </choice>
+        </element>
+        <element choice="1" default="open" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Investigating" sequence="1" value="investigating"/>
+                <element inactive_on_update="false" label="Resolved" sequence="2" value="resolved"/>
+                <element inactive_on_update="false" label="Closed" sequence="3" value="closed"/>
+                <element inactive_on_update="false" label="Open" sequence="0" value="open"/>
+            </choice>
+        </element>
+        <element label="Expected Quantity" mandatory="true" max_length="40" name="expected_quantity" type="integer"/>
+        <element label="Variance" max_length="40" name="variance" read_only="true" type="integer"/>
+        <element display="true" label="SKU" mandatory="true" max_length="50" name="sku" type="string"/>
+        <element label="Date Detected" mandatory="true" max_length="40" name="date_detected" type="glide_date_time"/>
+        <element label="Dark Store Location" mandatory="true" max_length="32" name="dark_store_location" reference="x_1920519_dark_s_0_dark_store_location" type="reference"/>
+        <element label="Notes" max_length="4000" name="notes" type="string"/>
+        <element label="Reported By" mandatory="true" max_length="32" name="reported_by" reference="sys_user" type="reference"/>
+        <element label="Product Name" mandatory="true" max_length="200" name="product_name" type="string"/>
+        <index name="index">
+            <element name="dark_store_location"/>
+        </index>
+        <index name="index2">
+            <element name="reported_by"/>
+        </index>
+    </element>
+</database>

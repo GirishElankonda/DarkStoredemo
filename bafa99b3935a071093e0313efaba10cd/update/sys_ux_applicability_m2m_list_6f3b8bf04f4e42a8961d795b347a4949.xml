@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+    <sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability display_value="Dark Ops Command Center Users">d128874e5f8347b39d70dade9cd535de</applicability>
+        <list display_value="Top Picker Performance">36d4f8ec9c9c460493edf47ffa17382f</list>
+        <order>0</order>
+        <sys_class_name>sys_ux_applicability_m2m_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 18:34:04</sys_created_on>
+        <sys_id>6f3b8bf04f4e42a8961d795b347a4949</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Dark Store Ops &amp;amp; Delivery Resolution" source="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dark Store Ops &amp;amp; Delivery Resolution">bafa99b3935a071093e0313efaba10cd</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_list_6f3b8bf04f4e42a8961d795b347a4949</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 18:34:04</sys_updated_on>
+    </sys_ux_applicability_m2m_list>
+</record_update>

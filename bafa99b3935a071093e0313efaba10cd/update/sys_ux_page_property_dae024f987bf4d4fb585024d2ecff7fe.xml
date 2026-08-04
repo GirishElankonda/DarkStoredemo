@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description/>
+        <name>chrome_tab</name>
+        <page display_value="Dark Ops Command Center">bdf75b731bbc4644b8ab65e7db9c643d</page>
+        <required_translations/>
+        <route/>
+        <suffix>chrome_tab</suffix>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 10:46:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dae024f987bf4d4fb585024d2ecff7fe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>chrome_tab</sys_name>
+        <sys_package display_value="Dark Store Ops &amp;amp; Delivery Resolution" source="x_1920519_dark_s_0">bafa99b3935a071093e0313efaba10cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dark Store Ops &amp;amp; Delivery Resolution">bafa99b3935a071093e0313efaba10cd</sys_scope>
+        <sys_update_name>sys_ux_page_property_dae024f987bf4d4fb585024d2ecff7fe</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 10:46:45</sys_updated_on>
+        <type>json</type>
+        <unique_name/>
+        <value>{"contextual":["record"],"newTabMenu":[{"label":{"translatable":true,"message":"New x_1920519_dark_s_0_order_complaint_case"},"routeInfo":{"route":"record","fields":{"table":"x_1920519_dark_s_0_order_complaint_case","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1920519_dark_s_0_order_complaint_case","canCreate":true}}},{"label":{"translatable":true,"message":"New x_1920519_dark_s_0_store_operational_issue"},"routeInfo":{"route":"record","fields":{"table":"x_1920519_dark_s_0_store_operational_issue","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1920519_dark_s_0_store_operational_issue","canCreate":true}}},{"label":{"translatable":true,"message":"New x_1920519_dark_s_0_store_operational_issues"},"routeInfo":{"route":"record","fields":{"table":"x_1920519_dark_s_0_store_operational_issues","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1920519_dark_s_0_store_operational_issues","canCreate":true}}},{"label":{"translatable":true,"message":"New x_1920519_dark_s_0_inventory_discrepancy"},"routeInfo":{"route":"record","fields":{"table":"x_1920519_dark_s_0_inventory_discrepancy","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1920519_dark_s_0_inventory_discrepancy","canCreate":true}}},{"label":{"translatable":true,"message":"New x_1920519_dark_s_0_picker_performance"},"routeInfo":{"route":"record","fields":{"table":"x_1920519_dark_s_0_picker_performance","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1920519_dark_s_0_picker_performance","canCreate":true}}},{"label":{"translatable":true,"message":"New x_1920519_dark_s_0_delivery_partner_incident"},"routeInfo":{"route":"record","fields":{"table":"x_1920519_dark_s_0_delivery_partner_incident","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1920519_dark_s_0_delivery_partner_incident","canCreate":true}}},{"label":{"translatable":true,"message":"New x_1920519_dark_s_0_delivery_zone"},"routeInfo":{"route":"record","fields":{"table":"x_1920519_dark_s_0_delivery_zone","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1920519_dark_s_0_delivery_zone","canCreate":true}}},{"label":{"translatable":true,"message":"New x_1920519_dark_s_0_dark_store_location"},"routeInfo":{"route":"record","fields":{"table":"x_1920519_dark_s_0_dark_store_location","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1920519_dark_s_0_dark_store_location","canCreate":true}}},{"label":{"translatable":true,"message":"New x_1920519_dark_s_0_dark_store_locations"},"routeInfo":{"route":"record","fields":{"table":"x_1920519_dark_s_0_dark_store_locations","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1920519_dark_s_0_dark_store_locations","canCreate":true}}}],"maxMainTabLimit":10,"maxTotalSubTabLimit":30}</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=dae024f987bf4d4fb585024d2ecff7fe"/>
+</record_update>
